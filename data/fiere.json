@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-28T12:34:51+00:00",
+ "aggiornato": "2026-11-29T12:48:09+00:00",
  "fonte": "AEFI - Associazione Esposizioni e Fiere Italiane (www.aefi.it)",
  "fiere": [
   {
@@ -81,58 +81,6 @@
    }
   },
   {
-   "id": "job-orienta-2026",
-   "nome": "JOB & ORIENTA",
-   "inizio": "2026-11-25",
-   "fine": "2026-11-28",
-   "settore": "Cultura Formazione Scuola",
-   "tipologia": "Nazionale",
-   "quartiere": "VERONAFIERE S.P.A.",
-   "citta": "Verona",
-   "provincia": "VR",
-   "regione": "Veneto",
-   "lat": 45.418259,
-   "lng": 10.981587,
-   "sito": "http://www.veronafiere.it/",
-   "fonte": "https://www.aefi.it/it/manifestazione/job-orienta-2026",
-   "sito_fiera": null,
-   "riassunto": "Grande salone di Verona su scuola, orientamento, formazione e lavoro, pensato per studenti, famiglie e insegnanti. Ingresso gratuito con registrazione.",
-   "fonte_riassunto": "https://globaltradefairs.com/tradefairs/event-details/joborienta",
-   "organizzatore": {
-    "nome": "VERONAFIERE",
-    "indirizzo": "VIALE DEL LAVORO, 8 - 37135, VERONA",
-    "telefono": "045/8298111",
-    "email": "info@veronafiere.it",
-    "sito": "http://www.veronafiere.it/"
-   }
-  },
-  {
-   "id": "fiere-zootecniche-internazionali-di-cremona-2026",
-   "nome": "FIERE ZOOTECNICHE INTERNAZIONALI DI CREMONA",
-   "inizio": "2026-11-26",
-   "fine": "2026-11-28",
-   "settore": "Agricoltura Zootecnia Pesca e Relativi Macchinari",
-   "tipologia": "Internazionale",
-   "quartiere": "CREMONA FIERE S.P.A.",
-   "citta": "Cremona",
-   "provincia": "CR",
-   "regione": "Lombardia",
-   "lat": 45.149765,
-   "lng": 10.03295,
-   "sito": "http://www.cremonafiere.it/",
-   "fonte": "https://www.aefi.it/it/manifestazione/fiere-zootecniche-internazionali-di-cremona-2026",
-   "sito_fiera": "https://fierezootecnichecr.it/",
-   "riassunto": "Le fiere della zootecnia di Cremona: bovini da latte, suini, avicoltura e caseificio in un unico evento, con attenzione a genetica e gestione dell'allevamento.",
-   "fonte_riassunto": "https://cowcare.eu/event/cremona-international-livestock-exhibition-fiere-zootecniche-internazionali-di-cremona/",
-   "organizzatore": {
-    "nome": "Cremona Fiere S.p.A.",
-    "indirizzo": "Piazza Zelioli Lanzini 1 - 26100 Cremona, Cremona",
-    "telefono": "+39 0372 598.011",
-    "email": "info@cremonafiere.it",
-    "sito": "http://www.cremonafiere.it/"
-   }
-  },
-  {
    "id": "wow-la-fiera-con-piu-passioni-2026-",
    "nome": "WOW La Fiera con più passioni",
    "inizio": "2026-11-26",
@@ -182,32 +130,6 @@
     "telefono": "049-98.32.150",
     "email": "info@multimediatre.com",
     "sito": "http://www.multimediatre.com/"
-   }
-  },
-  {
-   "id": "veronafil-2026-",
-   "nome": "VERONAFIL",
-   "inizio": "2026-11-26",
-   "fine": "2026-11-28",
-   "settore": "Arte Antiquariato Filatelia e Numismatica",
-   "tipologia": "Regionale",
-   "quartiere": "BOLOGNAFIERE S.P.A.",
-   "citta": "Bologna",
-   "provincia": "BO",
-   "regione": "Emilia-Romagna",
-   "lat": 44.509571,
-   "lng": 11.370032,
-   "sito": "www.veranofil.it",
-   "fonte": "https://www.aefi.it/it/manifestazione/veronafil-2026-",
-   "sito_fiera": null,
-   "riassunto": "Storica manifestazione di filatelia, numismatica, cartofilia e collezionismo vario, con commercianti, associazioni e collezionisti.",
-   "fonte_riassunto": "https://www.veronafil.it/en/association/about-us/",
-   "organizzatore": {
-    "nome": "ASS.NE FILATELICA NUMISMATICA SCALIGERA",
-    "indirizzo": "C.so Cavour, 2 37121 - VERONA, Verona",
-    "telefono": "045/8007714",
-    "email": "veronafil@veronafil.it",
-    "sito": "www.veranofil.it"
    }
   },
   {
@@ -312,32 +234,6 @@
     "telefono": "049-98.32.150",
     "email": "info@multimediatre.com",
     "sito": "http://www.multimediatre.com/"
-   }
-  },
-  {
-   "id": "fiera-dell-orientamento-2026",
-   "nome": "FIERA DELL'ORIENTAMENTO",
-   "inizio": "2026-11-27",
-   "fine": "2026-11-28",
-   "settore": "Cultura Formazione Scuola",
-   "tipologia": "Regionale",
-   "quartiere": "BERGAMO FIERA NUOVA S.P.A.",
-   "citta": "Bergamo",
-   "provincia": "BG",
-   "regione": "Lombardia",
-   "lat": 45.679073,
-   "lng": 9.702109,
-   "sito": "https://www.bergamofiera.it/",
-   "fonte": "https://www.aefi.it/it/manifestazione/fiera-dell-orientamento-2026",
-   "sito_fiera": null,
-   "riassunto": "Fiera della Provincia di Bergamo per aiutare studenti, famiglie e insegnanti a scegliere la scuola superiore e i percorsi di formazione, con gli stand degli istituti e incontri di orientamento.",
-   "fonte_riassunto": "https://albino-api.municipiumapp.it/s3/130/allegati/allegati-news/fiera-dell-orientamento-locandina-completa-con-programma.pdf",
-   "organizzatore": {
-    "nome": "PROMOBERG S.r.l.",
-    "indirizzo": "Via Lunga sn c/o Fiera Bergamo - 24125, Bergamo",
-    "telefono": "+39 035 32 30 911",
-    "email": "info@promoberg.it",
-    "sito": "https://www.bergamofiera.it/"
    }
   },
   {
@@ -1511,6 +1407,32 @@
     "telefono": "+39 055 369.31",
     "email": "dir.generale@pittimmagine.com",
     "sito": "http://www.pittimmagine.com/"
+   }
+  },
+  {
+   "id": "marca-by-bolognafiere-2027",
+   "nome": "MARCA by BOLOGNAFIERE",
+   "inizio": "2027-01-13",
+   "fine": "2027-01-14",
+   "settore": "Meccanica Strumentale Macchinari e Tecnologie per l'industria",
+   "tipologia": "Internazionale",
+   "quartiere": "BOLOGNAFIERE S.P.A.",
+   "citta": "Bologna",
+   "provincia": "BO",
+   "regione": "Emilia-Romagna",
+   "lat": 44.509571,
+   "lng": 11.370032,
+   "sito": "http://www.bolognafiere.com/",
+   "fonte": "https://www.aefi.it/it/manifestazione/marca-by-bolognafiere-2027",
+   "sito_fiera": "https://www.marca.bolognafiere.it/home/1348.html",
+   "riassunto": null,
+   "fonte_riassunto": null,
+   "organizzatore": {
+    "nome": "BolognaFiere S.p.A.",
+    "indirizzo": "Via della Fiera, 20 - 40127 Bologna, Bologna",
+    "telefono": "+39 051 28.21.11",
+    "email": "bolognafiere@pec.bolognafiere.it",
+    "sito": "http://www.bolognafiere.com/"
    }
   }
  ]
