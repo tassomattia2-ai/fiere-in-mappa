@@ -1031,5 +1031,9 @@
   "pitti immagine uomo": {
     "testo": "Salone internazionale della moda maschile, ospitato alla Fortezza da Basso: riunisce centinaia di marchi, dall'abbigliamento formale a quello sportivo e casual, fino a profumeria e accessori, con sezioni dedicate alle proposte più creative.",
     "fonte": "https://uomo.pittimmagine.com"
+  },
+  "marca by bolognafiere": {
+    "testo": "Salone internazionale dedicato alle private label, cioè i prodotti a marchio della distribuzione: alimentari, ortofrutta e non food, con la presenza diretta di catene e insegne della grande distribuzione.",
+    "fonte": "https://www.marcabybolognafiere.com/en/about-marca/the-trade-show/5300.html"
   }
 }
