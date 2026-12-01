@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-30T14:43:38+00:00",
+ "aggiornato": "2026-12-01T22:04:04+00:00",
  "fonte": "AEFI - Associazione Esposizioni e Fiere Italiane (www.aefi.it)",
  "fiere": [
   {
@@ -862,6 +862,136 @@
     "telefono": "+39 051 28.21.11",
     "email": "bolognafiere@pec.bolognafiere.it",
     "sito": "http://www.bolognafiere.com/"
+   }
+  },
+  {
+   "id": "vicenzaoro-january-2027",
+   "nome": "VICENZAORO JANUARY",
+   "inizio": "2027-01-15",
+   "fine": "2027-01-19",
+   "settore": "Oreficeria Orologeria Gioielleria Gemmologia",
+   "tipologia": "Internazionale",
+   "quartiere": "ITALIAN EXHIBITION GROUP S.P.A. - VICENZA",
+   "citta": "Vicenza",
+   "provincia": "VI",
+   "regione": "Veneto",
+   "lat": 45.529047,
+   "lng": 11.505639,
+   "sito": "http://www.iegexpo.it/",
+   "fonte": "https://www.aefi.it/it/manifestazione/vicenzaoro-january-2027",
+   "sito_fiera": "https://www.vicenzaoro.com/it/",
+   "riassunto": null,
+   "fonte_riassunto": null,
+   "organizzatore": {
+    "nome": "ITALIAN EXHIBITION GROUP",
+    "indirizzo": "Via dell'Oreficeria 16 - 36100, Vicenza",
+    "telefono": "+39 0444 969.111",
+    "email": "info@iegexpo.it",
+    "sito": "http://www.iegexpo.it/"
+   }
+  },
+  {
+   "id": "vo-vintage-2027",
+   "nome": "VO VINTAGE",
+   "inizio": "2027-01-15",
+   "fine": "2027-01-18",
+   "settore": "Oreficeria Orologeria Gioielleria Gemmologia",
+   "tipologia": "Regionale",
+   "quartiere": "ITALIAN EXHIBITION GROUP S.P.A. - VICENZA",
+   "citta": "Vicenza",
+   "provincia": "VI",
+   "regione": "Veneto",
+   "lat": 45.529047,
+   "lng": 11.505639,
+   "sito": "http://www.iegexpo.it/",
+   "fonte": "https://www.aefi.it/it/manifestazione/vo-vintage-2027",
+   "sito_fiera": null,
+   "riassunto": null,
+   "fonte_riassunto": null,
+   "organizzatore": {
+    "nome": "ITALIAN EXHIBITION GROUP",
+    "indirizzo": "Via dell'Oreficeria 16 - 36100, Vicenza",
+    "telefono": "+39 0444 969.111",
+    "email": "info@iegexpo.it",
+    "sito": "http://www.iegexpo.it/"
+   }
+  },
+  {
+   "id": "t-gold-2027",
+   "nome": "TGOLD",
+   "inizio": "2027-01-15",
+   "fine": "2027-01-19",
+   "settore": "Oreficeria Orologeria Gioielleria Gemmologia",
+   "tipologia": "Internazionale",
+   "quartiere": "ITALIAN EXHIBITION GROUP S.P.A. - VICENZA",
+   "citta": "Vicenza",
+   "provincia": "VI",
+   "regione": "Veneto",
+   "lat": 45.529047,
+   "lng": 11.505639,
+   "sito": "http://www.iegexpo.it/",
+   "fonte": "https://www.aefi.it/it/manifestazione/t-gold-2027",
+   "sito_fiera": "https://www.vicenzaoro.com/it/t-gold",
+   "riassunto": null,
+   "fonte_riassunto": null,
+   "organizzatore": {
+    "nome": "ITALIAN EXHIBITION GROUP",
+    "indirizzo": "Via dell'Oreficeria 16 - 36100, Vicenza",
+    "telefono": "+39 0444 969.111",
+    "email": "info@iegexpo.it",
+    "sito": "http://www.iegexpo.it/"
+   }
+  },
+  {
+   "id": "palakiss-jewelry-winter-show-2027",
+   "nome": "PALAKISS JEWELRY WINTER SHOW",
+   "inizio": "2027-01-15",
+   "fine": "2027-01-19",
+   "settore": "Oreficeria Orologeria Gioielleria Gemmologia",
+   "tipologia": "Internazionale",
+   "quartiere": "PALAKISS Srl",
+   "citta": "Vicenza",
+   "provincia": "VI",
+   "regione": "Veneto",
+   "lat": 45.5294133,
+   "lng": 11.5036101,
+   "sito": "http://www.palakiss.com/",
+   "fonte": "https://www.aefi.it/it/manifestazione/palakiss-jewelry-winter-show-2027",
+   "sito_fiera": "https://www.palakiss.com/it/",
+   "riassunto": null,
+   "fonte_riassunto": null,
+   "organizzatore": {
+    "nome": "Palakiss S.p.A.",
+    "indirizzo": "Via S. Marco 1808, Vicenza",
+    "telefono": "0444/341847",
+    "email": "info@palakiss.com",
+    "sito": "http://www.palakiss.com/"
+   }
+  },
+  {
+   "id": "baf-bergamo-arte-fiera-2027",
+   "nome": "BAF Bergamo Arte Fiera",
+   "inizio": "2027-01-15",
+   "fine": "2027-01-17",
+   "settore": "Arte Antiquariato Filatelia e Numismatica",
+   "tipologia": "Nazionale",
+   "quartiere": "BERGAMO FIERA NUOVA S.P.A.",
+   "citta": "Bergamo",
+   "provincia": "BG",
+   "regione": "Lombardia",
+   "lat": 45.679073,
+   "lng": 9.702109,
+   "sito": "https://www.bergamofiera.it/",
+   "fonte": "https://www.aefi.it/it/manifestazione/baf-bergamo-arte-fiera-2027",
+   "sito_fiera": null,
+   "riassunto": null,
+   "fonte_riassunto": null,
+   "organizzatore": {
+    "nome": "PROMOBERG S.r.l.",
+    "indirizzo": "Via Lunga sn c/o Fiera Bergamo - 24125, Bergamo",
+    "telefono": "+39 035 32 30 911",
+    "email": "info@promoberg.it",
+    "sito": "https://www.bergamofiera.it/"
    }
   }
  ]
