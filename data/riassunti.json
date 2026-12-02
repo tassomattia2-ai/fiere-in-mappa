@@ -1035,5 +1035,25 @@
   "marca by bolognafiere": {
     "testo": "Salone internazionale dedicato alle private label, cioè i prodotti a marchio della distribuzione: alimentari, ortofrutta e non food, con la presenza diretta di catene e insegne della grande distribuzione.",
     "fonte": "https://www.marcabybolognafiere.com/en/about-marca/the-trade-show/5300.html"
+  },
+  "baf bergamo arte fiera": {
+    "testo": "Mostra mercato di arte moderna e contemporanea a Bergamo, pensata per appassionati ed esperti, con opere esposte in vendita e un programma di eventi collaterali.",
+    "fonte": "https://www.bergamoartefiera.it/"
+  },
+  "palakiss jewelry winter show": {
+    "testo": "Showroom internazionale a Vicenza dedicato al settore orafo: gioielleria, orologeria e gemmologia, con un taglio rivolto soprattutto agli operatori professionali.",
+    "fonte": "https://www.aefi.it/it/manifestazione/palakiss-jewelry-winter-show-2027"
+  },
+  "tgold": {
+    "testo": "Salone internazionale dedicato alla tecnologia per il gioiello: macchinari, strumenti e soluzioni per la produzione orafa, inserito nel quartiere fieristico di Vicenza accanto alle altre rassegne del settore.",
+    "fonte": "https://www.vicenzaoro.com/it/t-gold"
+  },
+  "vicenzaoro january": {
+    "testo": "Appuntamento di Vicenza di inizio anno per il comparto orafo-gioielliero: oreficeria, gioielleria, orologeria e gemmologia, presentati in una vetrina internazionale per gli operatori del settore.",
+    "fonte": "https://www.aefi.it/it/manifestazione/vicenzaoro-january-2027"
+  },
+  "vo vintage": {
+    "testo": "Rassegna di Vicenza dedicata a orologi e gioielli vintage, che si svolge insieme a VICENZAORO January ed è aperta anche al pubblico, oltre che ad appassionati e collezionisti.",
+    "fonte": "https://www.vicenzaoro.com/en/vicenzaoro"
   }
 }
