@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-01T22:04:04+00:00",
+ "aggiornato": "2026-12-03T03:18:36+00:00",
  "fonte": "AEFI - Associazione Esposizioni e Fiere Italiane (www.aefi.it)",
  "fiere": [
   {
@@ -81,31 +81,6 @@
    }
   },
   {
-   "id": "circular-medical-expo-2026",
-   "nome": "CIRCULAR MEDICAL EXPO",
-   "inizio": "2026-12-01",
-   "fine": "2026-12-02",
-   "settore": "Attrezzature e Prodotti Medico-Ospedalieri",
-   "tipologia": "Internazionale",
-   "quartiere": "PADOVA HALL S.P.A.",
-   "citta": "Padova",
-   "provincia": "PD",
-   "regione": "Veneto",
-   "lat": 45.414087,
-   "lng": 11.887537,
-   "sito": "https://padovahall.it/",
-   "fonte": "https://www.aefi.it/it/manifestazione/circular-medical-expo-2026",
-   "sito_fiera": null,
-   "riassunto": "Evento B2B dedicato alla filiera biomedicale: aziende delle tecnologie e della produzione per la sanità si presentano e si incontrano tra esposizione, appuntamenti d'affari e convegni.",
-   "fonte_riassunto": "https://www.bluenext.it/en/?p=228677",
-   "organizzatore": {
-    "nome": "Padova Hall S.p.A.",
-    "indirizzo": "Via Tommaseo, 59, Padova",
-    "email": "padovahall@legalmail.it",
-    "sito": "https://padovahall.it/"
-   }
-  },
-  {
    "id": "ro-me-museum-exhibition-2026",
    "nome": "RO.ME MUSEUM EXHIBITION",
    "inizio": "2026-12-02",
@@ -129,32 +104,6 @@
     "telefono": "06.65074200",
     "email": "info@fieraroma.it",
     "sito": "http://www.fieraroma.it/"
-   }
-  },
-  {
-   "id": "fiera-del-bue-grasso-2026",
-   "nome": "FIERA DEL BUE GRASSO",
-   "inizio": "2026-12-02",
-   "fine": "2026-12-02",
-   "settore": "Agricoltura Zootecnia Pesca e Relativi Macchinari",
-   "tipologia": "Nazionale",
-   "quartiere": null,
-   "citta": "Moncalvo",
-   "provincia": "AT",
-   "regione": "Piemonte",
-   "lat": 45.050205,
-   "lng": 8.2650382,
-   "sito": "www.comune.moncalvo.at.it",
-   "fonte": "https://www.aefi.it/it/manifestazione/fiera-del-bue-grasso-2026",
-   "sito_fiera": null,
-   "riassunto": "Antichissima fiera di Moncalvo, con oltre 380 edizioni alle spalle: si premiano i migliori capi di bue grasso e si festeggia con il tradizionale bollito misto.",
-   "fonte_riassunto": "https://www.ilturista.info/blog/fiera-bue-grasso-sagra-bollito-moncalvo/",
-   "organizzatore": {
-    "nome": "Comune di Moncalvo (AT)",
-    "indirizzo": "Piazza Buronzo 2, Moncalvo",
-    "telefono": "0141/917.505",
-    "email": "info@fieradeltartufodimoncalvo.it",
-    "sito": "www.comune.moncalvo.at.it"
    }
   },
   {
@@ -992,6 +941,84 @@
     "telefono": "+39 035 32 30 911",
     "email": "info@promoberg.it",
     "sito": "https://www.bergamofiera.it/"
+   }
+  },
+  {
+   "id": "expo-riva-schuh-digital-2027-",
+   "nome": "106 EXPO RIVA SCHUH E GARDABAGS",
+   "inizio": "2027-01-16",
+   "fine": "2027-01-19",
+   "settore": "Calzature Pelletteria Pelli Cuoio",
+   "tipologia": "Internazionale",
+   "quartiere": "RIVA DEL GARDA - FIERECONGRESSI S.P.A.",
+   "citta": "Riva del Garda",
+   "provincia": "TN",
+   "regione": "Trentino-Alto Adige",
+   "lat": 45.884347,
+   "lng": 10.844815,
+   "sito": "www.rivadelgardafierecongressi.it",
+   "fonte": "https://www.aefi.it/it/manifestazione/expo-riva-schuh-digital-2027-",
+   "sito_fiera": "https://exporivaschuh.it/it",
+   "riassunto": null,
+   "fonte_riassunto": null,
+   "organizzatore": {
+    "nome": "Riva del Garda Fierecongressi S.p.A.",
+    "indirizzo": "Parco Lido - 38066, Riva del Garda",
+    "telefono": "0464/570153",
+    "email": "info@exporivaschuh.it",
+    "sito": "www.rivadelgardafierecongressi.it"
+   }
+  },
+  {
+   "id": "ultracon-2027",
+   "nome": "ULTRACON",
+   "inizio": "2027-01-16",
+   "fine": "2027-01-17",
+   "settore": "Editoria Stampe e Grafica",
+   "tipologia": "Nazionale",
+   "quartiere": "CREMONA FIERE S.P.A.",
+   "citta": "Cremona",
+   "provincia": "CR",
+   "regione": "Lombardia",
+   "lat": 45.149765,
+   "lng": 10.03295,
+   "sito": "http://www.centrofiera.it/",
+   "fonte": "https://www.aefi.it/it/manifestazione/ultracon-2027",
+   "sito_fiera": "https://ultracon.it/",
+   "riassunto": null,
+   "fonte_riassunto": null,
+   "organizzatore": {
+    "nome": "Centro Fiera del Garda Spa",
+    "indirizzo": "Via Brescia , 129 - 25018, Montichiari",
+    "telefono": "+39 030 96.11.48",
+    "email": "info@centrofiera.it",
+    "sito": "http://www.centrofiera.it/"
+   }
+  },
+  {
+   "id": "millevini-2027",
+   "nome": "MilleVini & MilleFormaggi",
+   "inizio": "2027-01-16",
+   "fine": "2027-01-17",
+   "settore": "Alimenti Bevande e Relative Tecnologie",
+   "tipologia": "Nazionale",
+   "quartiere": "FIERA MILLENARIA DI GONZAGA S.R.L.",
+   "citta": "Gonzaga",
+   "provincia": "MN",
+   "regione": "Lombardia",
+   "lat": 44.954898,
+   "lng": 10.824966,
+   "sito": "http://www.fieramillenaria.it/",
+   "fonte": "https://www.aefi.it/it/manifestazione/millevini-2027",
+   "sito_fiera": null,
+   "riassunto": null,
+   "fonte_riassunto": null,
+   "organizzatore": {
+    "nome": "Fiera Millenaria di Gonzaga S.r.l.",
+    "indirizzo": "Via fiera millenaria, 13 - 46023, Gonzaga",
+    "telefono": "+39 0376 580.98",
+    "email": "info@fieramillenaria.it",
+    "sito": "http://www.fieramillenaria.it/"
    }
   }
  ]
