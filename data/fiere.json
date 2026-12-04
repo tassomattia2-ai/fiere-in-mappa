@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-03T03:18:36+00:00",
+ "aggiornato": "2026-12-04T04:54:35+00:00",
  "fonte": "AEFI - Associazione Esposizioni e Fiere Italiane (www.aefi.it)",
  "fiere": [
   {
@@ -104,32 +104,6 @@
     "telefono": "06.65074200",
     "email": "info@fieraroma.it",
     "sito": "http://www.fieraroma.it/"
-   }
-  },
-  {
-   "id": "ai-new-technologies-and-blockchain-revolution-2026",
-   "nome": "AI – New Technologies and Blockchain Revolution",
-   "inizio": "2026-12-02",
-   "fine": "2026-12-03",
-   "settore": "IT e Telecomunicazioni",
-   "tipologia": "Regionale",
-   "quartiere": "BERGAMO FIERA NUOVA S.P.A.",
-   "citta": "Bergamo",
-   "provincia": "BG",
-   "regione": "Lombardia",
-   "lat": 45.679073,
-   "lng": 9.702109,
-   "sito": "http://www.bergamofieranuova.it/",
-   "fonte": "https://www.aefi.it/it/manifestazione/ai-new-technologies-and-blockchain-revolution-2026",
-   "sito_fiera": null,
-   "riassunto": "Summit B2B sulla trasformazione digitale: intelligenza artificiale, blockchain e automazione per imprese e istituzioni, tra interventi, incontri e stand.",
-   "fonte_riassunto": "https://events.coinpedia.org/ai-digital-tech-and-blockchain-revolution-summit-2026-8791/",
-   "organizzatore": {
-    "nome": "BlueChain S.r.l.",
-    "indirizzo": "Via Bruno Buozzi n. 6, Bolzano",
-    "telefono": "0471565050",
-    "email": "info@bluechain.it",
-    "sito": "http://www.bergamofieranuova.it/"
    }
   },
   {
@@ -1019,6 +993,32 @@
     "telefono": "+39 0376 580.98",
     "email": "info@fieramillenaria.it",
     "sito": "http://www.fieramillenaria.it/"
+   }
+  },
+  {
+   "id": "tuttohotel-2027",
+   "nome": "TUTTOHOTEL",
+   "inizio": "2027-01-18",
+   "fine": "2027-01-20",
+   "settore": null,
+   "tipologia": "Nazionale",
+   "quartiere": "MOSTRA D'OLTREMARE S.P.A.",
+   "citta": "Napoli",
+   "provincia": "NA",
+   "regione": "Campania",
+   "lat": 40.824862,
+   "lng": 14.193145,
+   "sito": "http://www.tuttopizzaexpo.com/",
+   "fonte": "https://www.aefi.it/it/manifestazione/tuttohotel-2027",
+   "sito_fiera": null,
+   "riassunto": null,
+   "fonte_riassunto": null,
+   "organizzatore": {
+    "nome": "Squisito Eventi srl",
+    "indirizzo": "Via Michele Parise 51, napoli",
+    "telefono": "08119173674",
+    "email": "info@tuttopizzaexpo.com",
+    "sito": "http://www.tuttopizzaexpo.com/"
    }
   }
  ]
