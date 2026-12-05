@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04T04:54:35+00:00",
+ "aggiornato": "2026-12-05T12:47:47+00:00",
  "fonte": "AEFI - Associazione Esposizioni e Fiere Italiane (www.aefi.it)",
  "fiere": [
   {
@@ -78,32 +78,6 @@
     "telefono": "0541 848022",
     "email": "info@prolocosantagatafeltria.com",
     "sito": "http://www.prolocosantagatafeltria.com /"
-   }
-  },
-  {
-   "id": "ro-me-museum-exhibition-2026",
-   "nome": "RO.ME MUSEUM EXHIBITION",
-   "inizio": "2026-12-02",
-   "fine": "2026-12-04",
-   "settore": "Arte Antiquariato Filatelia e Numismatica",
-   "tipologia": "Internazionale",
-   "quartiere": "FIERA ROMA S.R.L.",
-   "citta": "Roma",
-   "provincia": "RM",
-   "regione": "Lazio",
-   "lat": 41.811852,
-   "lng": 12.331032,
-   "sito": "http://www.fieraroma.it/",
-   "fonte": "https://www.aefi.it/it/manifestazione/ro-me-museum-exhibition-2026",
-   "sito_fiera": "https://romemuseumexhibition.com/",
-   "riassunto": "Evento di Fiera Roma dedicato a chi lavora nei musei e nei luoghi della cultura: servizi, tecnologie e progetti per conservare e valorizzare l'arte.",
-   "fonte_riassunto": "https://romemuseumexhibition.com/",
-   "organizzatore": {
-    "nome": "FIERA ROMA S.r.l.",
-    "indirizzo": "Via Portuense 1645 - 1647, Roma",
-    "telefono": "06.65074200",
-    "email": "info@fieraroma.it",
-    "sito": "http://www.fieraroma.it/"
    }
   },
   {
@@ -909,6 +883,32 @@
    "sito_fiera": null,
    "riassunto": "Mostra mercato di arte moderna e contemporanea a Bergamo, pensata per appassionati ed esperti, con opere esposte in vendita e un programma di eventi collaterali.",
    "fonte_riassunto": "https://www.bergamoartefiera.it/",
+   "organizzatore": {
+    "nome": "PROMOBERG S.r.l.",
+    "indirizzo": "Via Lunga sn c/o Fiera Bergamo - 24125, Bergamo",
+    "telefono": "+39 035 32 30 911",
+    "email": "info@promoberg.it",
+    "sito": "https://www.bergamofiera.it/"
+   }
+  },
+  {
+   "id": "ifa-italian-fine-art-2027",
+   "nome": "IFA - Italian Fine Art",
+   "inizio": "2027-01-15",
+   "fine": "2027-01-24",
+   "settore": null,
+   "tipologia": "Nazionale",
+   "quartiere": "BERGAMO FIERA NUOVA S.P.A.",
+   "citta": "Bergamo",
+   "provincia": "BG",
+   "regione": "Lombardia",
+   "lat": 45.679073,
+   "lng": 9.702109,
+   "sito": "https://www.bergamofiera.it/",
+   "fonte": "https://www.aefi.it/it/manifestazione/ifa-italian-fine-art-2027",
+   "sito_fiera": null,
+   "riassunto": null,
+   "fonte_riassunto": null,
    "organizzatore": {
     "nome": "PROMOBERG S.r.l.",
     "indirizzo": "Via Lunga sn c/o Fiera Bergamo - 24125, Bergamo",
