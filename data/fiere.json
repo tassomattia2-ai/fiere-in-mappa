@@ -1,33 +1,7 @@
 {
- "aggiornato": "2026-12-06T12:45:04+00:00",
+ "aggiornato": "2026-12-07T14:26:42+00:00",
  "fonte": "AEFI - Associazione Esposizioni e Fiere Italiane (www.aefi.it)",
  "fiere": [
-  {
-   "id": "fiera-del-tartufo-bianco-d-alba-2026",
-   "nome": "FIERA DEL TARTUFO BIANCO D'ALBA",
-   "inizio": "2026-10-10",
-   "fine": "2026-12-06",
-   "settore": "Alimenti Bevande e Relative Tecnologie",
-   "tipologia": "Internazionale",
-   "quartiere": "Ente Fiera di Alba",
-   "citta": "Alba",
-   "provincia": "CN",
-   "regione": "Piemonte",
-   "lat": 44.6988525,
-   "lng": 8.0349168,
-   "sito": "http://www.comune.alba.cn.it/",
-   "fonte": "https://www.aefi.it/it/manifestazione/fiera-del-tartufo-bianco-d-alba-2026",
-   "sito_fiera": "https://www.fieradeltartufo.org/",
-   "riassunto": "La fiera internazionale più famosa dedicata al tartufo bianco: per diverse settimane, ad Alba, mercato del tartufo, degustazioni, eventi culturali e gastronomici tra Langhe e Roero.",
-   "fonte_riassunto": "https://www.fieradeltartufo.org/",
-   "organizzatore": {
-    "nome": "Comune di Alba",
-    "indirizzo": "Piazza Risorgimento 1 - 12051, Alba",
-    "telefono": "+39 0173 29.22.44",
-    "email": "alba@comune.alba.cn.it",
-    "sito": "http://www.comune.alba.cn.it/"
-   }
-  },
   {
    "id": "cadeaux-al-castello-2026",
    "nome": "CADEAUX AL CASTELLO",
@@ -159,58 +133,6 @@
    }
   },
   {
-   "id": "mostra-internazionale-canina-2026",
-   "nome": "MOSTRA INTERNAZIONALE CANINA",
-   "inizio": "2026-12-04",
-   "fine": "2026-12-06",
-   "settore": "Agricoltura Zootecnia Pesca e Relativi Macchinari",
-   "tipologia": "Internazionale",
-   "quartiere": "UMBRIA FIERE S.P.A.",
-   "citta": "Bastia Umbra",
-   "provincia": "PG",
-   "regione": "Umbria",
-   "lat": 43.09998,
-   "lng": 12.55806,
-   "sito": "www.gruppocinofiloperugino.org",
-   "fonte": "https://www.aefi.it/it/manifestazione/mostra-internazionale-canina-2026",
-   "sito_fiera": null,
-   "riassunto": "Esposizione internazionale di bellezza canina organizzata dal Gruppo Cinofilo Perugino: cani di razza giudicati da esperti per i premi e i titoli ufficiali, aperta anche al pubblico.",
-   "fonte_riassunto": "https://www.umbriatourism.it/-/international-dog-show",
-   "organizzatore": {
-    "nome": "Gruppo Cinofilo Perugino",
-    "indirizzo": "Via Settevalli 133/r, Perugia",
-    "telefono": "0758004005",
-    "email": "g.cinofiloperugino@tiscali.it",
-    "sito": "www.gruppocinofiloperugino.org"
-   }
-  },
-  {
-   "id": "esposizione-internazionale-canina-20266",
-   "nome": "Esposizione Canina",
-   "inizio": "2026-12-04",
-   "fine": "2026-12-06",
-   "settore": "Agricoltura Zootecnia Pesca e Relativi Macchinari",
-   "tipologia": "Regionale",
-   "quartiere": "UMBRIA FIERE S.P.A.",
-   "citta": "Bastia Umbra",
-   "provincia": "PG",
-   "regione": "Umbria",
-   "lat": 43.09998,
-   "lng": 12.55806,
-   "sito": "www.gruppocinofiloperugino.org",
-   "fonte": "https://www.aefi.it/it/manifestazione/esposizione-internazionale-canina-20266",
-   "sito_fiera": null,
-   "riassunto": "Esposizione internazionale di bellezza canina organizzata dal Gruppo Cinofilo Perugino: cani di razza giudicati da esperti per i premi e i titoli ufficiali, aperta anche al pubblico.",
-   "fonte_riassunto": "https://www.umbriatourism.it/-/international-dog-show",
-   "organizzatore": {
-    "nome": "Gruppo Cinofilo Perugino",
-    "indirizzo": "Via Settevalli 133/r, Perugia",
-    "telefono": "0758004005",
-    "email": "g.cinofiloperugino@tiscali.it",
-    "sito": "www.gruppocinofiloperugino.org"
-   }
-  },
-  {
    "id": "af-l-artigianato-in-fiera-2026",
    "nome": "ARTIGIANO IN FIERA",
    "inizio": "2026-12-05",
@@ -260,84 +182,6 @@
     "telefono": "3393766746",
     "email": "ideeinfierasrl@pec.it",
     "sito": "https://www.festivaldelloriente.it"
-   }
-  },
-  {
-   "id": "parma-comics-and-games-2026",
-   "nome": "PARMA COMICS AND GAMES",
-   "inizio": "2026-12-05",
-   "fine": "2026-12-06",
-   "settore": "Editoria Stampe e Grafica",
-   "tipologia": "Regionale",
-   "quartiere": "FIERE DI PARMA S.P.A.",
-   "citta": "Parma",
-   "provincia": "PR",
-   "regione": "Emilia-Romagna",
-   "lat": 44.8465,
-   "lng": 10.2934,
-   "sito": "http://www.blunautilus.it/",
-   "fonte": "https://www.aefi.it/it/manifestazione/parma-comics-and-games-2026",
-   "sito_fiera": null,
-   "riassunto": "Fiera del fumetto e del gioco nel quartiere fieristico di Parma: fumetti, giochi e cultura pop, con espositori, collezionisti e appassionati.",
-   "fonte_riassunto": "https://www.voloscontato.it/sagre-ed-eventi/parma-comics-games-info-dove-e-quando.php",
-   "organizzatore": {
-    "nome": "Blu Nautilis S.r.l.",
-    "indirizzo": "Piazzale C. Battisti 22/E, Rimini",
-    "telefono": "0541.439.574",
-    "email": "info@blunutilus.it",
-    "sito": "http://www.blunautilus.it/"
-   }
-  },
-  {
-   "id": "fiera-del-tartufo-2026-62065--",
-   "nome": "Fiera del Tartufo",
-   "inizio": "2026-12-06",
-   "fine": "2026-12-06",
-   "settore": "Agricoltura Zootecnia Pesca e Relativi Macchinari",
-   "tipologia": "Nazionale",
-   "quartiere": null,
-   "citta": "San Damiano d'Asti",
-   "provincia": "AT",
-   "regione": "Piemonte",
-   "lat": 44.833445,
-   "lng": 8.063534,
-   "sito": "www.comune.sandamiano.at.it",
-   "fonte": "https://www.aefi.it/it/manifestazione/fiera-del-tartufo-2026-62065--",
-   "sito_fiera": null,
-   "riassunto": "Fiera Nazionale del Tartufo Bianco nel borgo medievale di Trisobbio, nel Monferrato: una domenica di fine ottobre dedicata al tartufo bianco e alle eccellenze del territorio.",
-   "fonte_riassunto": "https://www.mentelocale.it/alessandria/96241-fiera-nazionale-del-tartufo-bianco-di-trisobbio.htm",
-   "organizzatore": {
-    "nome": "Comune di San Damiano d'Asti",
-    "indirizzo": "Piazza Libertà n. 2, San Damiano d'Asti",
-    "telefono": "0141/975056",
-    "email": "commercio@comune.sandamiano.at.it",
-    "sito": "www.comune.sandamiano.at.it"
-   }
-  },
-  {
-   "id": "lakecomo-vintage-market-2026",
-   "nome": "LAKECOMO Vintage & Market",
-   "inizio": "2026-12-06",
-   "fine": "2026-12-06",
-   "settore": "Hobbistica, tempo libero, laboratori artigianali",
-   "tipologia": "Locale",
-   "quartiere": "LARIOFIERE COMO LECCO",
-   "citta": "Erba",
-   "provincia": "CO",
-   "regione": "Lombardia",
-   "lat": 45.814503,
-   "lng": 9.247656,
-   "sito": "http://www.lariofiere.com/",
-   "fonte": "https://www.aefi.it/it/manifestazione/lakecomo-vintage-market-2026",
-   "sito_fiera": null,
-   "riassunto": "Grande mercato del vintage a Lariofiere, con oltre 300 espositori di abiti, accessori e oggetti d'epoca.",
-   "fonte_riassunto": "https://lakecomotourism.it/lake-como-vintage-market-returns-to-lariofiere/",
-   "organizzatore": {
-    "nome": "Lario Fiere",
-    "indirizzo": "Viale Rasegone 20 - 22036, Erba",
-    "telefono": "031/6371",
-    "email": "info@lariofiere.com",
-    "sito": "http://www.lariofiere.com/"
    }
   },
   {
@@ -1097,6 +941,58 @@
     "telefono": "+39 055 369.31",
     "email": "dir.generale@pittimmagine.com",
     "sito": "http://www.pittimmagine.com/"
+   }
+  },
+  {
+   "id": "milano-home-2027",
+   "nome": "MILANO HOME",
+   "inizio": "2027-01-21",
+   "fine": "2027-01-24",
+   "settore": null,
+   "tipologia": "Internazionale",
+   "quartiere": "FIERA MILANO S.P.A.",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "lat": 45.520698,
+   "lng": 9.079041,
+   "sito": "http://www.fieramilano.com/",
+   "fonte": "https://www.aefi.it/it/manifestazione/milano-home-2027",
+   "sito_fiera": "https://www.milanohome.com/",
+   "riassunto": null,
+   "fonte_riassunto": null,
+   "organizzatore": {
+    "nome": "Fiera Milano S.p.A.",
+    "indirizzo": "Strada statale del Sempione, 28, 20017, Rho",
+    "telefono": "02.4997.1",
+    "email": "areatecnica1@fieramilano.it",
+    "sito": "http://www.fieramilano.com/"
+   }
+  },
+  {
+   "id": "quick-more-2027",
+   "nome": "QUICK & MORE",
+   "inizio": "2027-01-21",
+   "fine": "2027-01-24",
+   "settore": null,
+   "tipologia": "Internazionale",
+   "quartiere": "FIERA MILANO S.P.A.",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "lat": 45.520698,
+   "lng": 9.079041,
+   "sito": "http://www.fieramilano.com/",
+   "fonte": "https://www.aefi.it/it/manifestazione/quick-more-2027",
+   "sito_fiera": "https://www.quickandmoreexhibition.it/",
+   "riassunto": null,
+   "fonte_riassunto": null,
+   "organizzatore": {
+    "nome": "Fiera Milano S.p.A.",
+    "indirizzo": "Strada statale del Sempione, 28, 20017, Rho",
+    "telefono": "02.4997.1",
+    "email": "areatecnica1@fieramilano.it",
+    "sito": "http://www.fieramilano.com/"
    }
   }
  ]
