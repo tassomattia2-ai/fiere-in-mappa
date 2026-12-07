@@ -1075,5 +1075,17 @@
   "ifa - italian fine art": {
     "testo": "Mostra mercato di alto antiquariato al quartiere fieristico di Bergamo: gallerie e antiquari propongono opere d'arte antica di pregio, dal Quattrocento all'Ottocento, rivolte a collezionisti e appassionati. Si svolge in abbinamento alla fiera d'arte moderna e contemporanea BAF.",
     "fonte": "https://www.aefi.it/it/manifestazione/ifa-italian-fine-art-2027"
+  },
+  "pitti immagine bimbo": {
+    "testo": "Fiera della moda dedicata all'abbigliamento per bambini, ospitata alla Fortezza da Basso di Firenze e pensata per chi lavora nel settore della moda infantile.",
+    "fonte": "https://www.aefi.it/it/manifestazione/pitti-immagine-bimbo-2027"
+  },
+  "pitti immagine filati": {
+    "testo": "Appuntamento fiorentino per il mondo tessile: filati, tessuti per abbigliamento e arredamento e merceria, con proposte rivolte a chi opera nella moda e nella produzione.",
+    "fonte": "https://www.aefi.it/it/manifestazione/pitti-immagine-filati-2027"
+  },
+  "pte - promotion trade exhibition": {
+    "testo": "Fiera milanese dedicata ad articoli da regalo, casalinghi e bigiotteria, con un'offerta pensata per il commercio e la distribuzione di questi prodotti.",
+    "fonte": "https://www.aefi.it/it/manifestazione/pte-promotion-trade-exhibition-2027"
   }
 }
