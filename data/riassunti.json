@@ -1087,5 +1087,13 @@
   "pte - promotion trade exhibition": {
     "testo": "Fiera milanese dedicata ad articoli da regalo, casalinghi e bigiotteria, con un'offerta pensata per il commercio e la distribuzione di questi prodotti.",
     "fonte": "https://www.aefi.it/it/manifestazione/pte-promotion-trade-exhibition-2027"
+  },
+  "milano home": {
+    "testo": "Fiera di Rho dedicata a chi vende nei negozi: propone arredo e decorazione per la casa, articoli per la tavola, idee regalo e lifestyle. È riservata ai visitatori professionali e ha preso il posto di HOMI.",
+    "fonte": "https://www.aefi.it/it/manifestazione/milano-home-2027"
+  },
+  "quick & more": {
+    "testo": "Appuntamento di Rho dedicato alla distribuzione di articoli per la casa, decorazioni per le feste e oggettistica regalo. Si rivolge ai rivenditori che cercano assortimenti a prezzi competitivi e si svolge in contemporanea con Milano Home.",
+    "fonte": "https://www.aefi.it/it/manifestazione/quick-more-2027"
   }
 }
