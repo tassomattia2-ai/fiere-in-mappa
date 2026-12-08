@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07T14:26:42+00:00",
+ "aggiornato": "2026-12-08T15:01:14+00:00",
  "fonte": "AEFI - Associazione Esposizioni e Fiere Italiane (www.aefi.it)",
  "fiere": [
   {
@@ -993,6 +993,32 @@
     "telefono": "02.4997.1",
     "email": "areatecnica1@fieramilano.it",
     "sito": "http://www.fieramilano.com/"
+   }
+  },
+  {
+   "id": "motor-bike-expo-2027",
+   "nome": "MOTOR BIKE EXPO",
+   "inizio": "2027-01-22",
+   "fine": "2027-01-24",
+   "settore": null,
+   "tipologia": "Internazionale",
+   "quartiere": "VERONAFIERE S.P.A.",
+   "citta": "Verona",
+   "provincia": "VR",
+   "regione": "Veneto",
+   "lat": 45.418259,
+   "lng": 10.981587,
+   "sito": "http://www.veronafiere.it/",
+   "fonte": "https://www.aefi.it/it/manifestazione/motor-bike-expo-2027",
+   "sito_fiera": "https://www.motorbikeexpo.it/",
+   "riassunto": null,
+   "fonte_riassunto": null,
+   "organizzatore": {
+    "nome": "VERONAFIERE",
+    "indirizzo": "VIALE DEL LAVORO, 8 - 37135, VERONA",
+    "telefono": "045/8298111",
+    "email": "info@veronafiere.it",
+    "sito": "http://www.veronafiere.it/"
    }
   }
  ]
