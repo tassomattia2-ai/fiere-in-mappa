@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08T15:01:14+00:00",
+ "aggiornato": "2026-12-09T17:30:49+00:00",
  "fonte": "AEFI - Associazione Esposizioni e Fiere Italiane (www.aefi.it)",
  "fiere": [
   {
@@ -52,58 +52,6 @@
     "telefono": "0541 848022",
     "email": "info@prolocosantagatafeltria.com",
     "sito": "http://www.prolocosantagatafeltria.com /"
-   }
-  },
-  {
-   "id": "piu-libri-piu-liberi-2026",
-   "nome": "PIU' LIBRI PIU' LIBERI",
-   "inizio": "2026-12-04",
-   "fine": "2026-12-08",
-   "settore": "Editoria Stampe e Grafica",
-   "tipologia": "Nazionale",
-   "quartiere": "Roma Convention Center La Nuvola",
-   "citta": "Roma",
-   "provincia": "RM",
-   "regione": "Lazio",
-   "lat": 41.8337649,
-   "lng": 12.4733253,
-   "sito": "www.aie.it",
-   "fonte": "https://www.aefi.it/it/manifestazione/piu-libri-piu-liberi-2026",
-   "sito_fiera": null,
-   "riassunto": "La fiera nazionale della piccola e media editoria, nata nel 2002 e organizzata dall'Associazione Italiana Editori alla Nuvola dell'EUR: centinaia di editori indipendenti e un ricco programma di presentazioni e incontri.",
-   "fonte_riassunto": "https://turismoroma.it/it/node/178322",
-   "organizzatore": {
-    "nome": "Associazione Italiana Editori Milano",
-    "indirizzo": "Corso di Porta Romana, 108, Milano",
-    "telefono": "0289280800",
-    "email": "segreteria@aie.it",
-    "sito": "www.aie.it"
-   }
-  },
-  {
-   "id": "fiera-fredda-della-lumaca-2026",
-   "nome": "FIERA FREDDA DELLA LUMACA",
-   "inizio": "2026-12-04",
-   "fine": "2026-12-08",
-   "settore": "Alimenti Bevande e Relative Tecnologie",
-   "tipologia": "Nazionale",
-   "quartiere": null,
-   "citta": "Borgo San Dalmazzo",
-   "provincia": "CN",
-   "regione": "Piemonte",
-   "lat": 44.3269526,
-   "lng": 7.4695328,
-   "sito": "www.fierafredda.it",
-   "fonte": "https://www.aefi.it/it/manifestazione/fiera-fredda-della-lumaca-2026",
-   "sito_fiera": null,
-   "riassunto": "Fiera storica di Borgo San Dalmazzo, nata nel 1569 e dedicata alla lumaca: mercato, prodotti tipici, piatti a base di chiocciole nei ristoranti della zona e tante iniziative in paese.",
-   "fonte_riassunto": "https://cuneodice.it/varie/cuneo-e-valli/per-la-fiera-fredda-torna-la-rassegna-sotto-il-segno-della-lumaca_81048.html",
-   "organizzatore": {
-    "nome": "COMUNE DI BORGO SAN DALMAZZO",
-    "indirizzo": "Via Roma 74, Borgo San Dalmazzo",
-    "telefono": "0171/754.111",
-    "email": "protocollo@comune.borgosandalmazzo.cn.it",
-    "sito": "www.fierafredda.it"
    }
   },
   {
@@ -182,32 +130,6 @@
     "telefono": "3393766746",
     "email": "ideeinfierasrl@pec.it",
     "sito": "https://www.festivaldelloriente.it"
-   }
-  },
-  {
-   "id": "remoto-2026",
-   "nome": "REMOTO",
-   "inizio": "2026-12-08",
-   "fine": "2026-12-08",
-   "settore": "Veicoli Trasporti e Relative Attrezzature",
-   "tipologia": "Regionale",
-   "quartiere": "FERRARA EXPO S.R.L.",
-   "citta": "Ferrara",
-   "provincia": "FE",
-   "regione": "Emilia-Romagna",
-   "lat": 44.816976,
-   "lng": 11.584051,
-   "sito": "http://www.ferrarafiere.it/",
-   "fonte": "https://www.aefi.it/it/manifestazione/remoto-2026",
-   "sito_fiera": null,
-   "riassunto": "Mostra mercato dedicata alle due ruote classiche: biciclette e moto d'epoca, ricambi e accessori per collezionisti e appassionati.",
-   "fonte_riassunto": "https://www.eventiesagre.it/Eventi_Mostra+Mercato/21107261_Remoto.html",
-   "organizzatore": {
-    "nome": "Ferrara Fiere",
-    "indirizzo": "Via della Fiera 11 - 44100, Ferrara",
-    "telefono": "0532/900713",
-    "email": "info@ferrarafiere.it",
-    "sito": "http://www.ferrarafiere.it/"
    }
   },
   {
@@ -1019,6 +941,84 @@
     "telefono": "045/8298111",
     "email": "info@veronafiere.it",
     "sito": "http://www.veronafiere.it/"
+   }
+  },
+  {
+   "id": "sigep-2027",
+   "nome": "SIGEP THE WORLD EXPO FOR FOODSERVICE EXCELLENCE",
+   "inizio": "2027-01-23",
+   "fine": "2027-01-27",
+   "settore": null,
+   "tipologia": "Internazionale",
+   "quartiere": "ITALIAN EXHIBITION GROUP S.P.A. - RIMINI",
+   "citta": "Rimini",
+   "provincia": "RN",
+   "regione": "Emilia-Romagna",
+   "lat": 44.069734,
+   "lng": 12.526671,
+   "sito": "http://www.iegexpo.it/",
+   "fonte": "https://www.aefi.it/it/manifestazione/sigep-2027",
+   "sito_fiera": "https://www.sigep.it/sigep/sigep",
+   "riassunto": null,
+   "fonte_riassunto": null,
+   "organizzatore": {
+    "nome": "ITALIAN EXHIBITION GROUP",
+    "indirizzo": "Via Emilia 155 - 47921 Rimini, Rimini",
+    "telefono": "0541/744111",
+    "email": "info@iegexpo.it",
+    "sito": "http://www.iegexpo.it/"
+   }
+  },
+  {
+   "id": "mostra-scambio-2027",
+   "nome": "Mostra Scambio",
+   "inizio": "2027-01-23",
+   "fine": "2027-01-24",
+   "settore": null,
+   "tipologia": "Nazionale",
+   "quartiere": "A1 Expo",
+   "citta": "San Marco Evangelista",
+   "provincia": "CE",
+   "regione": "Campania",
+   "lat": 41.0331719,
+   "lng": 14.3290797,
+   "sito": "www.a1expo.com",
+   "fonte": "https://www.aefi.it/it/manifestazione/mostra-scambio-2027",
+   "sito_fiera": null,
+   "riassunto": "Mostra scambio al polo fieristico A1Expò di San Marco Evangelista (Caserta Sud): oltre 7.000 m² coperti con auto, moto e biciclette d'epoca, ricambi, accessori e modellini.",
+   "fonte_riassunto": "https://www.napolike.it/mostra-scambio-2024-con-auto-e-moto-depoca",
+   "organizzatore": {
+    "nome": "ANCAT S.R.L.",
+    "indirizzo": "Via Annunziata snc, Limatola",
+    "telefono": "0823 17 66542",
+    "email": "info@a1expo.com",
+    "sito": "www.a1expo.com"
+   }
+  },
+  {
+   "id": "nerd-show-2027",
+   "nome": "NERD SHOW",
+   "inizio": "2027-01-23",
+   "fine": "2027-01-24",
+   "settore": null,
+   "tipologia": "Nazionale",
+   "quartiere": "BOLOGNAFIERE S.P.A.",
+   "citta": "Bologna",
+   "provincia": "BO",
+   "regione": "Emilia-Romagna",
+   "lat": 44.509571,
+   "lng": 11.370032,
+   "sito": "http://www.bolognafiere.com/",
+   "fonte": "https://www.aefi.it/it/manifestazione/nerd-show-2027",
+   "sito_fiera": null,
+   "riassunto": null,
+   "fonte_riassunto": null,
+   "organizzatore": {
+    "nome": "BolognaFiere S.p.A.",
+    "indirizzo": "Via della Fiera, 20 - 40127 Bologna, Bologna",
+    "telefono": "+39 051 28.21.11",
+    "email": "bolognafiere@pec.bolognafiere.it",
+    "sito": "http://www.bolognafiere.com/"
    }
   }
  ]
