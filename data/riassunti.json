@@ -1099,5 +1099,13 @@
   "motor bike expo": {
     "testo": "Salone internazionale delle due ruote a Veronafiere, nato attorno al mondo custom e special e aperto anche a moto di serie, sport e turismo, con bike show, spettacoli e prove in sella.",
     "fonte": "https://www.moto.it/news/motor-bike-expo-2027-ecco-cosa-vedremo-a-verona-dal-22-al-24-gennaio.html"
+  },
+  "nerd show": {
+    "testo": "Fiera di cultura pop e tempo libero per il grande pubblico: videogiochi con tornei e area arcade, fumetti, cosplay, giochi da tavolo e collezionismo, con spettacoli e incontri con autori e ospiti.",
+    "fonte": "https://www.voloscontato.it/sagre-ed-eventi/nerd-show-bologna-quando-dove-e-info.php"
+  },
+  "sigep the world expo for foodservice excellence": {
+    "testo": "Salone internazionale per i professionisti del foodservice: gelateria, pasticceria, cioccolato, caffè, panificazione e pizza, con aziende espositrici da vari Paesi e gare di settore tra i protagonisti dell'evento.",
+    "fonte": "https://www.gamberorosso.it/notizie/sigep-rimini-2025/"
   }
 }

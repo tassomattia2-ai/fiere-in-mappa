@@ -959,8 +959,8 @@
    "sito": "http://www.iegexpo.it/",
    "fonte": "https://www.aefi.it/it/manifestazione/sigep-2027",
    "sito_fiera": "https://www.sigep.it/sigep/sigep",
-   "riassunto": null,
-   "fonte_riassunto": null,
+   "riassunto": "Salone internazionale per i professionisti del foodservice: gelateria, pasticceria, cioccolato, caffè, panificazione e pizza, con aziende espositrici da vari Paesi e gare di settore tra i protagonisti dell'evento.",
+   "fonte_riassunto": "https://www.gamberorosso.it/notizie/sigep-rimini-2025/",
    "organizzatore": {
     "nome": "ITALIAN EXHIBITION GROUP",
     "indirizzo": "Via Emilia 155 - 47921 Rimini, Rimini",
@@ -1011,8 +1011,8 @@
    "sito": "http://www.bolognafiere.com/",
    "fonte": "https://www.aefi.it/it/manifestazione/nerd-show-2027",
    "sito_fiera": null,
-   "riassunto": null,
-   "fonte_riassunto": null,
+   "riassunto": "Fiera di cultura pop e tempo libero per il grande pubblico: videogiochi con tornei e area arcade, fumetti, cosplay, giochi da tavolo e collezionismo, con spettacoli e incontri con autori e ospiti.",
+   "fonte_riassunto": "https://www.voloscontato.it/sagre-ed-eventi/nerd-show-bologna-quando-dove-e-info.php",
    "organizzatore": {
     "nome": "BolognaFiere S.p.A.",
     "indirizzo": "Via della Fiera, 20 - 40127 Bologna, Bologna",
