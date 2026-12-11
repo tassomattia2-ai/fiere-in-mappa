@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T19:02:47+00:00",
+ "aggiornato": "2026-12-11T20:17:55+00:00",
  "fonte": "AEFI - Associazione Esposizioni e Fiere Italiane (www.aefi.it)",
  "fiere": [
   {
@@ -130,32 +130,6 @@
     "telefono": "3393766746",
     "email": "ideeinfierasrl@pec.it",
     "sito": "https://www.festivaldelloriente.it"
-   }
-  },
-  {
-   "id": "agri-e-tour-2026",
-   "nome": "AGRI E TOUR",
-   "inizio": "2026-12-10",
-   "fine": "2026-12-10",
-   "settore": "Turismo e Campeggio",
-   "tipologia": "Nazionale",
-   "quartiere": "AREZZO FIERE E CONGRESSI S.R.L.",
-   "citta": "Arezzo",
-   "provincia": "AR",
-   "regione": "Toscana",
-   "lat": 43.478709,
-   "lng": 11.861115,
-   "sito": "https://arezzofiere.it/",
-   "fonte": "https://www.aefi.it/it/manifestazione/agri-e-tour-2026",
-   "sito_fiera": null,
-   "riassunto": "Salone nazionale dell'agriturismo e dell'agricoltura multifunzionale: incontri d'affari tra agriturismi e operatori turistici italiani e stranieri, con formazione e approfondimenti sul settore.",
-   "fonte_riassunto": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/fiere-calendario-ottobredicembre-2026-arezzo-nRC_03102026_1917_454103107.html",
-   "organizzatore": {
-    "nome": "Arezzo Fiere e Congressi S.r.l",
-    "indirizzo": "Via Lazzaro Spallanzani, 23, Arezzo",
-    "telefono": "0575 9361",
-    "email": "info@arezzofiere.it",
-    "sito": "https://arezzofiere.it/"
    }
   },
   {
@@ -1019,6 +993,32 @@
     "telefono": "+39 051 28.21.11",
     "email": "bolognafiere@pec.bolognafiere.it",
     "sito": "http://www.bolognafiere.com/"
+   }
+  },
+  {
+   "id": "m-it-meet-italian-brands-2027",
+   "nome": "M.IT. MEET ITALIAN BRANDS",
+   "inizio": "2027-01-25",
+   "fine": "2027-01-26",
+   "settore": null,
+   "tipologia": "Internazionale",
+   "quartiere": "MOSTRA D'OLTREMARE S.P.A.",
+   "citta": "Napoli",
+   "provincia": "NA",
+   "regione": "Campania",
+   "lat": 40.824862,
+   "lng": 14.193145,
+   "sito": "http://www.mostradoltremare.it/",
+   "fonte": "https://www.aefi.it/it/manifestazione/m-it-meet-italian-brands-2027",
+   "sito_fiera": null,
+   "riassunto": null,
+   "fonte_riassunto": null,
+   "organizzatore": {
+    "nome": "Mostra d'Oltremare",
+    "indirizzo": "Viale Kennedy 54 - 80125, Napoli",
+    "telefono": "0817258022 - 0817258023",
+    "email": "fieradellacasa@mostradoltremare.it",
+    "sito": "http://www.mostradoltremare.it/"
    }
   }
  ]
