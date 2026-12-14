@@ -1111,5 +1111,13 @@
   "m.it. meet italian brands": {
     "testo": "Evento di moda alla Mostra d'Oltremare di Napoli dedicato all'incontro tra imprese italiane del settore abbigliamento e accessori e buyer, con incontri d'affari B2B più che una classica fiera espositiva.",
     "fonte": "https://www.napolike.it/meet-italian-brands-2025-alla-mostra-doltremare-la-moda-campana-incontra-il-mercato-globale"
+  },
+  "fieragricola tech": {
+    "testo": "Appuntamento annuale dedicato all'innovazione tecnologica in agricoltura: esposizione e convegni su agricoltura di precisione, robotica, automazione, irrigazione intelligente ed energie rinnovabili, per operatori e aziende della filiera.",
+    "fonte": "https://www.fieragricola.it/"
+  },
+  "klimahouse": {
+    "testo": "Fiera internazionale dell'edilizia sostenibile e dell'efficienza energetica: materiali isolanti, serramenti, costruzioni in legno e soluzioni tecniche per costruire e risanare, con congressi ed eventi collaterali. Rivolta soprattutto ai professionisti.",
+    "fonte": "https://www.fierabolzano.it/it/klimahouse/home"
   }
 }
