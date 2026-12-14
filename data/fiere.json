@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T18:39:17+00:00",
+ "aggiornato": "2026-12-14T20:12:53+00:00",
  "fonte": "AEFI - Associazione Esposizioni e Fiere Italiane (www.aefi.it)",
  "fiere": [
   {
@@ -29,32 +29,6 @@
    }
   },
   {
-   "id": "il-paese-del-natale-2026",
-   "nome": "Il Paese del Natale",
-   "inizio": "2026-11-29",
-   "fine": "2026-12-13",
-   "settore": "Fiere Campionarie",
-   "tipologia": "Nazionale",
-   "quartiere": null,
-   "citta": "Sant'Agata Feltria",
-   "provincia": "RN",
-   "regione": "Emilia-Romagna",
-   "lat": 43.8643024,
-   "lng": 12.2079994,
-   "sito": "http://www.prolocosantagatafeltria.com /",
-   "fonte": "https://www.aefi.it/it/manifestazione/il-paese-del-natale-2026",
-   "sito_fiera": null,
-   "riassunto": "Fiera nazionale del Natale nel borgo di Sant'Agata Feltria: nei giorni di festa di dicembre il centro storico si riempie di bancarelle, presepi, prodotti tipici e iniziative per famiglie.",
-   "fonte_riassunto": "https://www.eventiesagre.it/Mercatini_Natale/19801_Mercatini+Natalizi+A+S+Agata+Feltria.html",
-   "organizzatore": {
-    "nome": "Pro Loco Sant'Agata Feltria",
-    "indirizzo": "Piazza Garibaldi 12, Sant'Agata Feltria",
-    "telefono": "0541 848022",
-    "email": "info@prolocosantagatafeltria.com",
-    "sito": "http://www.prolocosantagatafeltria.com /"
-   }
-  },
-  {
    "id": "natale-village-2026",
    "nome": "NATALE VILLAGE",
    "inizio": "2026-12-04",
@@ -78,110 +52,6 @@
     "telefono": "0823 17 66542",
     "email": "info@a1expo.com",
     "sito": "www.a1expo.com"
-   }
-  },
-  {
-   "id": "af-l-artigianato-in-fiera-2026",
-   "nome": "ARTIGIANO IN FIERA",
-   "inizio": "2026-12-05",
-   "fine": "2026-12-13",
-   "settore": "Artigianato Subfornitura",
-   "tipologia": "Internazionale",
-   "quartiere": "FIERA MILANO S.P.A.",
-   "citta": "Milano",
-   "provincia": "MI",
-   "regione": "Lombardia",
-   "lat": 45.520698,
-   "lng": 9.079041,
-   "sito": "http://www.gestionefiere.com/",
-   "fonte": "https://www.aefi.it/it/manifestazione/af-l-artigianato-in-fiera-2026",
-   "sito_fiera": "https://artigianoinfiera.it/",
-   "riassunto": "La grande mostra mercato internazionale dell'artigianato a Fiera Milano Rho: artigiani da tutta Italia e dal mondo con oggetti fatti a mano, arredo, design e specialità gastronomiche da assaggiare.",
-   "fonte_riassunto": "https://www.italia.it/it/lombardia/milano/cosa-fare/evento-artigiano-in-fiera",
-   "organizzatore": {
-    "nome": "GE.FI. S.p.A.",
-    "indirizzo": "Via Achille Papa n. 30 - 20149, Milano",
-    "telefono": "+39 02 319.119.11",
-    "email": "info@gestionefiere.com",
-    "sito": "http://www.gestionefiere.com/"
-   }
-  },
-  {
-   "id": "festival-dell-oriente-2026",
-   "nome": "FESTIVAL DELL'ORIENTE",
-   "inizio": "2026-12-05",
-   "fine": "2026-12-13",
-   "settore": "Hobbistica, tempo libero, laboratori artigianali",
-   "tipologia": "Internazionale",
-   "quartiere": "PADOVA HALL S.P.A.",
-   "citta": "Padova",
-   "provincia": "PD",
-   "regione": "Veneto",
-   "lat": 45.414087,
-   "lng": 11.887537,
-   "sito": "https://www.festivaldelloriente.it",
-   "fonte": "https://www.aefi.it/it/manifestazione/festival-dell-oriente-2026",
-   "sito_fiera": "https://www.festivaldelloriente.it/",
-   "riassunto": "Festival dedicato alle culture asiatiche: spettacoli, aree culturali, arti marziali, benessere, laboratori e cucina orientale.",
-   "fonte_riassunto": "https://www.festivaldelloriente.it/",
-   "organizzatore": {
-    "nome": "IDEE IN FIERA S.r.l. / FESTIVAL DELL'ORIENTE",
-    "indirizzo": "Via Spallanzani 22/A, Roma",
-    "telefono": "3393766746",
-    "email": "ideeinfierasrl@pec.it",
-    "sito": "https://www.festivaldelloriente.it"
-   }
-  },
-  {
-   "id": "evoo-trends-2026",
-   "nome": "EVOO TRENDS",
-   "inizio": "2026-12-11",
-   "fine": "2026-12-13",
-   "settore": "Alimenti Bevande e Relative Tecnologie",
-   "tipologia": "Internazionale",
-   "quartiere": "FIERA ROMA S.R.L.",
-   "citta": "Roma",
-   "provincia": "RM",
-   "regione": "Lazio",
-   "lat": 41.811852,
-   "lng": 12.331032,
-   "sito": "http://www.fieraroma.it/",
-   "fonte": "https://www.aefi.it/it/manifestazione/evoo-trends-2026",
-   "sito_fiera": "https://www.evootrends.it/",
-   "riassunto": "Fiera dedicata all'olio extravergine d'oliva, organizzata da Fiera Roma con Unaprol: produttori, degustazioni e incontri su tutta la filiera olivicola.",
-   "fonte_riassunto": "https://www.evootrends.it/",
-   "organizzatore": {
-    "nome": "FIERA ROMA S.r.l.",
-    "indirizzo": "Via Portuense 1645 - 1647, Roma",
-    "telefono": "06.65074200",
-    "email": "info@fieraroma.it",
-    "sito": "http://www.fieraroma.it/"
-   }
-  },
-  {
-   "id": "castanea-expo-2026",
-   "nome": "CASTANEA EXPO",
-   "inizio": "2026-12-11",
-   "fine": "2026-12-13",
-   "settore": "Agricoltura Zootecnia Pesca e Relativi Macchinari",
-   "tipologia": "Internazionale",
-   "quartiere": "FIRENZE FIERA S.P.A.",
-   "citta": "Firenze",
-   "provincia": "FI",
-   "regione": "Toscana",
-   "lat": 43.777803,
-   "lng": 11.249289,
-   "sito": "http://www.firenzefiera.it/",
-   "fonte": "https://www.aefi.it/it/manifestazione/castanea-expo-2026",
-   "sito_fiera": null,
-   "riassunto": "Fiera nazionale dedicata a tutta la filiera del castagno, dal bosco alla tavola: ricerca, tecnologie, prodotti a base di castagne e valorizzazione turistica dei territori.",
-   "fonte_riassunto": "https://www.firenzefiera.it/news/castanea-expo-torna-alla-fortezza-da-basso-di-firenze-dall11-al-13-dicembre-2026-con-una-seconda-edizione-ricca-di-novita",
-   "organizzatore": {
-    "nome": "Firenze Fiera S.p.A.",
-    "indirizzo": "Piazza Adua 1 - 50123, Firenze",
-    "telefono": "+39 055 497.21",
-    "email": "info@firenzefiera.it",
-    "sito": "http://www.firenzefiera.it/"
    }
   },
   {
@@ -210,54 +80,6 @@
    }
   },
   {
-   "id": "be-comics-be-games-torino-2026-63024",
-   "nome": "BE COMICS! BE GAMES! BE XMAS!",
-   "inizio": "2026-12-12",
-   "fine": "2026-12-13",
-   "settore": "Editoria Stampe e Grafica",
-   "tipologia": "Regionale",
-   "quartiere": "LINGOTTO FIERE",
-   "citta": "Torino",
-   "provincia": "TO",
-   "regione": "Piemonte",
-   "lat": 45.036292,
-   "lng": 7.670259,
-   "sito": "http://www.gl-events.it/",
-   "fonte": "https://www.aefi.it/it/manifestazione/be-comics-be-games-torino-2026-63024",
-   "sito_fiera": "https://torino.becomics.it/",
-   "riassunto": "L'edizione natalizia di Be Comics! Be Games! al Lingotto: fumetti, manga, videogiochi e cultura pop, con incontri, spettacoli e ospiti per un weekend di festa.",
-   "fonte_riassunto": "https://lingottofiere.it/en/?p=4688",
-   "organizzatore": {
-    "sito": "http://www.gl-events.it/"
-   }
-  },
-  {
-   "id": "parma-bagarre-2026-63054",
-   "nome": "Parma Bagarre",
-   "inizio": "2026-12-12",
-   "fine": "2026-12-13",
-   "settore": "Arte Antiquariato Filatelia e Numismatica",
-   "tipologia": "Regionale",
-   "quartiere": "FIERE DI PARMA S.P.A.",
-   "citta": "Parma",
-   "provincia": "PR",
-   "regione": "Emilia-Romagna",
-   "lat": 44.8465,
-   "lng": 10.2934,
-   "sito": "http://www.fiereparma.it/",
-   "fonte": "https://www.aefi.it/it/manifestazione/parma-bagarre-2026-63054",
-   "sito_fiera": null,
-   "riassunto": "Il déballage delle Fiere di Parma: mercato di antiquariato, modernariato e oggetti da collezione, con la merce esposta direttamente dai commercianti.",
-   "fonte_riassunto": "https://www.cantonfair.net/event/65332-mercanteinfiera-autunno",
-   "organizzatore": {
-    "nome": "Fiere di Parma S.p.A.",
-    "indirizzo": "Viale Delle Esposizioni 393A c.a.p 43126, Parma",
-    "telefono": "+39 0521 99.61",
-    "email": "direzione@fiereparma.it",
-    "sito": "http://www.fiereparma.it/"
-   }
-  },
-  {
    "id": "fiera-del-cappone-di-morozzo-2026",
    "nome": "Fiera del Cappone di Morozzo",
    "inizio": "2026-12-13",
@@ -281,32 +103,6 @@
     "telefono": "0171/772.001",
     "email": "protocollo@comune.morozzo.cn.it",
     "sito": "www.capponedimorozzo.it"
-   }
-  },
-  {
-   "id": "usatissimo-2026",
-   "nome": "USATISSIMO",
-   "inizio": "2026-12-13",
-   "fine": "2026-12-13",
-   "settore": "Arte Antiquariato Filatelia e Numismatica",
-   "tipologia": "Locale",
-   "quartiere": "MODENAFIERE S.R.L.",
-   "citta": "Modena",
-   "provincia": "MO",
-   "regione": "Emilia-Romagna",
-   "lat": 44.655896,
-   "lng": 10.858099,
-   "sito": "http://www.modenafiere.it/",
-   "fonte": "https://www.aefi.it/it/manifestazione/usatissimo-2026",
-   "sito_fiera": null,
-   "riassunto": "Mercatino dell'usato a ModenaFiere: privati ed espositori vendono oggetti di casa e da collezione, e si può contrattare sul prezzo.",
-   "fonte_riassunto": "https://www.eventiesagre.it/Fiere_Altre/21132803_Usatissimo.html",
-   "organizzatore": {
-    "nome": "ModenaFiere S.r.l.",
-    "indirizzo": "Viale Virgilio 58/B - 41100, Modena",
-    "telefono": "059/848380-848899-848673",
-    "email": "info@modenafiere.it",
-    "sito": "http://www.modenafiere.it/"
    }
   },
   {
