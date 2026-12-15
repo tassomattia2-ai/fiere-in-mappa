@@ -1,33 +1,7 @@
 {
- "aggiornato": "2026-12-14T20:12:53+00:00",
+ "aggiornato": "2026-12-15T23:57:02+00:00",
  "fonte": "AEFI - Associazione Esposizioni e Fiere Italiane (www.aefi.it)",
  "fiere": [
-  {
-   "id": "cadeaux-al-castello-2026",
-   "nome": "CADEAUX AL CASTELLO",
-   "inizio": "2026-11-07",
-   "fine": "2026-12-14",
-   "settore": "Fiere Campionarie",
-   "tipologia": "Nazionale",
-   "quartiere": null,
-   "citta": "Limatola",
-   "provincia": "BN",
-   "regione": "Campania",
-   "lat": 41.140817,
-   "lng": 14.39293,
-   "sito": "www.castellodilimatola.it",
-   "fonte": "https://www.aefi.it/it/manifestazione/cadeaux-al-castello-2026",
-   "sito_fiera": null,
-   "riassunto": "I mercatini di Natale nel castello normanno di Limatola (Benevento), trasformato in un mondo da fiaba: circa 80 espositori di antiquariato, ceramiche artistiche, artigianato e prodotti gastronomici, la casa di Babbo Natale, giullari, falconieri, cori gospel e rievocazioni storiche. Biglietto d'ingresso.",
-   "fonte_riassunto": "https://www.eroicafenice.com/napoli/eventi-napoli/cadeaux-al-castello/",
-   "organizzatore": {
-    "nome": "Castelli Management S.r.l.",
-    "indirizzo": "Via Castello n. 1, Limatola",
-    "telefono": "0823 484143",
-    "email": "info@castellodilimatola.it",
-    "sito": "www.castellodilimatola.it"
-   }
-  },
   {
    "id": "natale-village-2026",
    "nome": "NATALE VILLAGE",
@@ -52,57 +26,6 @@
     "telefono": "0823 17 66542",
     "email": "info@a1expo.com",
     "sito": "www.a1expo.com"
-   }
-  },
-  {
-   "id": "fiere-di-santa-lucia-di-piave-2026",
-   "nome": "Fiere di Santa Lucia di Piave",
-   "inizio": "2026-12-12",
-   "fine": "2026-12-14",
-   "settore": "Fiere Campionarie",
-   "tipologia": "Internazionale",
-   "quartiere": "AZIENDA SPECIALE FIERE DI SANTA LUCIA DI PIAVE",
-   "citta": "Santa Lucia di Piave",
-   "provincia": "TV",
-   "regione": "Veneto",
-   "lat": 45.844316,
-   "lng": 12.2871738,
-   "sito": "http://www.fieresantalucia.it/",
-   "fonte": "https://www.aefi.it/it/manifestazione/fiere-di-santa-lucia-di-piave-2026",
-   "sito_fiera": "https://www.fieresantalucia.it/",
-   "riassunto": "Storica fiera internazionale dell'agricoltura di Santa Lucia di Piave, tra le colline del Prosecco, legata alla festa della patrona: macchine, prodotti agricoli, espositori e incontri.",
-   "fonte_riassunto": "https://www.itinerarinelgusto.it/sagre-e-feste/fiera-internazionale-dell-agricoltura-di-santa-lucia-di-piave-2137",
-   "organizzatore": {
-    "nome": "Azienda Speciale Santa Lucia Fiere",
-    "indirizzo": "Piazza 28 Ottobre 1978, Santa Lucia di Piave",
-    "email": "direzione@fieresantalucia.it",
-    "sito": "http://www.fieresantalucia.it/"
-   }
-  },
-  {
-   "id": "fiera-del-cappone-di-morozzo-2026",
-   "nome": "Fiera del Cappone di Morozzo",
-   "inizio": "2026-12-13",
-   "fine": "2026-12-14",
-   "settore": "Agricoltura Zootecnia Pesca e Relativi Macchinari",
-   "tipologia": "Nazionale",
-   "quartiere": null,
-   "citta": "Morozzo",
-   "provincia": "CN",
-   "regione": "Piemonte",
-   "lat": 44.4283545,
-   "lng": 7.6929081,
-   "sito": "www.capponedimorozzo.it",
-   "fonte": "https://www.aefi.it/it/manifestazione/fiera-del-cappone-di-morozzo-2026",
-   "sito_fiera": null,
-   "riassunto": "Storica fiera nazionale dedicata al cappone di Morozzo, presidio Slow Food: mostra e premiazione dei capponi, mercato e pranzi a base di cappone curati dalle Pro Loco.",
-   "fonte_riassunto": "https://www.fondazioneslowfood.com/en/slow-food-presidia/morozzo-capon/",
-   "organizzatore": {
-    "nome": "Comune di Morozzo - Pro Loco - Consorzio per la tutela e la valorizzazione del cappone di Morozzo e delle produzioni avicole tradizionali",
-    "indirizzo": "Via Bongioanni 4, Morozzo",
-    "telefono": "0171/772.001",
-    "email": "protocollo@comune.morozzo.cn.it",
-    "sito": "www.capponedimorozzo.it"
    }
   },
   {
