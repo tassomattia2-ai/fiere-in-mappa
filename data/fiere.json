@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T10:41:45+00:00",
+ "aggiornato": "2026-12-18T10:12:09+00:00",
  "fonte": "AEFI - Associazione Esposizioni e Fiere Italiane (www.aefi.it)",
  "fiere": [
   {
@@ -27,26 +27,6 @@
     "email": "info@a1expo.com",
     "sito": "www.a1expo.com"
    }
-  },
-  {
-   "id": "orientasicilia-2025",
-   "nome": "ORIENTASicilia",
-   "inizio": "2026-12-15",
-   "fine": "2026-12-17",
-   "settore": null,
-   "tipologia": "Regionale",
-   "quartiere": "SICILIA FIERA",
-   "citta": "Misterbianco",
-   "provincia": "CT",
-   "regione": "Sicilia",
-   "lat": 37.5191722,
-   "lng": 15.0079363,
-   "sito": null,
-   "fonte": "https://www.aefi.it/it/manifestazione/orientasicilia-2025",
-   "sito_fiera": null,
-   "riassunto": "Grande salone dell'orientamento per gli studenti delle scuole superiori: università, accademie ed enti di formazione presentano corsi e percorsi dopo il diploma.",
-   "fonte_riassunto": "https://www.unipa.it/strutture/orientamento/eventi/orienta-sicilia--catania-dicembre-2025/index.html",
-   "organizzatore": null
   },
   {
    "id": "fiera-del-bue-grasso-2026-62109",
@@ -794,6 +774,32 @@
     "telefono": "043429001 - 0434243068",
     "email": "attilio@virusconcerti.it",
     "sito": "http://www.virusconcerti.it/"
+   }
+  },
+  {
+   "id": "hospitality-2027",
+   "nome": "Hospitality",
+   "inizio": "2027-02-01",
+   "fine": "2027-02-04",
+   "settore": null,
+   "tipologia": "Internazionale",
+   "quartiere": "RIVA DEL GARDA - FIERECONGRESSI S.P.A.",
+   "citta": "Riva del Garda",
+   "provincia": "TN",
+   "regione": "Trentino-Alto Adige",
+   "lat": 45.884347,
+   "lng": 10.844815,
+   "sito": "www.rivadelgardafierecongressi.it",
+   "fonte": "https://www.aefi.it/it/manifestazione/hospitality-2027",
+   "sito_fiera": "https://hospitalityriva.it/it",
+   "riassunto": null,
+   "fonte_riassunto": null,
+   "organizzatore": {
+    "nome": "Riva del Garda Fierecongressi S.p.A.",
+    "indirizzo": "Parco Lido - 38066, Riva del Garda",
+    "telefono": "0464/570153",
+    "email": "info@exporivaschuh.it",
+    "sito": "www.rivadelgardafierecongressi.it"
    }
   }
  ]
