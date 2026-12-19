@@ -1123,5 +1123,9 @@
   "mostra mercato del disco e cd del fvg": {
     "testo": "Mostra mercato dedicata ai dischi in vinile e ai CD usati e da collezione, al quartiere fieristico di Pordenone: un appuntamento per appassionati e collezionisti di musica.",
     "fonte": "https://www.aefi.it/it/manifestazione/mostra-del-disco-2027"
+  },
+  "hospitality": {
+    "testo": "Salone dell'accoglienza dedicato al mondo Ho.Re.Ca.: attrezzature, tecnologie e prodotti per hotel, ristoranti e pubblici esercizi, rivolto agli operatori professionali del settore.",
+    "fonte": "https://www.aefi.it/it/manifestazione/hospitality-2027"
   }
 }
