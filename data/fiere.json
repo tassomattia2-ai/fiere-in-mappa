@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T10:12:09+00:00",
+ "aggiornato": "2026-12-19T09:45:29+00:00",
  "fonte": "AEFI - Associazione Esposizioni e Fiere Italiane (www.aefi.it)",
  "fiere": [
   {
@@ -800,6 +800,84 @@
     "telefono": "0464/570153",
     "email": "info@exporivaschuh.it",
     "sito": "www.rivadelgardafierecongressi.it"
+   }
+  },
+  {
+   "id": "MILANO-UNICA-IDEABIELLA-2027-62682",
+   "nome": "MILANO UNICA - IDEABIELLA",
+   "inizio": "2027-02-02",
+   "fine": "2027-02-04",
+   "settore": null,
+   "tipologia": "Internazionale",
+   "quartiere": "FIERA MILANO S.P.A.",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "lat": 45.520698,
+   "lng": 9.079041,
+   "sito": "http://www.ideabiella.it/",
+   "fonte": "https://www.aefi.it/it/manifestazione/MILANO-UNICA-IDEABIELLA-2027-62682",
+   "sito_fiera": "https://www.milanounica.it/it/mu32-le-aziende-ideabiella-presenti-su-e-milanounica-connect",
+   "riassunto": null,
+   "fonte_riassunto": null,
+   "organizzatore": {
+    "nome": "IdeaBiella S.r.l.",
+    "indirizzo": "Via Torino n. 56, Biella",
+    "telefono": "+39 015 848.32.42",
+    "email": "info@ideabiella.it",
+    "sito": "http://www.ideabiella.it/"
+   }
+  },
+  {
+   "id": "milano-unica-shirt-avenue-2027-62683",
+   "nome": "MILANO UNICA - SHIRT AVENUE",
+   "inizio": "2027-02-02",
+   "fine": "2027-02-04",
+   "settore": null,
+   "tipologia": "Internazionale",
+   "quartiere": "FIERA MILANO S.P.A.",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "lat": 45.520698,
+   "lng": 9.079041,
+   "sito": "http://www.ascontexpromozioni.it/",
+   "fonte": "https://www.aefi.it/it/manifestazione/milano-unica-shirt-avenue-2027-62683",
+   "sito_fiera": "https://www.milanounica.it/it",
+   "riassunto": null,
+   "fonte_riassunto": null,
+   "organizzatore": {
+    "nome": "ASCONTEX PROMOZIONI S.R.L.",
+    "indirizzo": "Via Alberto Riva Villasanta n. 3, Milano",
+    "telefono": "+39 02 661.038.38",
+    "email": "shirtavenue@ascontex.com",
+    "sito": "http://www.ascontexpromozioni.it/"
+   }
+  },
+  {
+   "id": "milano-unica-moda-in-tessuti-e-accessori-2027-62684",
+   "nome": "MILANO UNICA",
+   "inizio": "2027-02-02",
+   "fine": "2027-02-04",
+   "settore": null,
+   "tipologia": "Internazionale",
+   "quartiere": "FIERA MILANO S.P.A.",
+   "citta": "Milano",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "lat": 45.520698,
+   "lng": 9.079041,
+   "sito": "http://www.modain.it/",
+   "fonte": "https://www.aefi.it/it/manifestazione/milano-unica-moda-in-tessuti-e-accessori-2027-62684",
+   "sito_fiera": "https://www.milanounica.it/it",
+   "riassunto": null,
+   "fonte_riassunto": null,
+   "organizzatore": {
+    "nome": "S.I.TE.X Spa",
+    "indirizzo": "Via Alberto Riva Villasanta 3, Milano",
+    "telefono": "+39 02 66103820",
+    "email": "info@fieramodain.it",
+    "sito": "http://www.modain.it/"
    }
   }
  ]
