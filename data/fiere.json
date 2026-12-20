@@ -818,8 +818,8 @@
    "sito": "http://www.ideabiella.it/",
    "fonte": "https://www.aefi.it/it/manifestazione/MILANO-UNICA-IDEABIELLA-2027-62682",
    "sito_fiera": "https://www.milanounica.it/it/mu32-le-aziende-ideabiella-presenti-su-e-milanounica-connect",
-   "riassunto": null,
-   "fonte_riassunto": null,
+   "riassunto": "Area di Milano Unica dedicata ai tessuti per l'abbigliamento maschile di alta sartoria, pensata per operatori e buyer del settore moda.",
+   "fonte_riassunto": "https://www.ideabiella.it/",
    "organizzatore": {
     "nome": "IdeaBiella S.r.l.",
     "indirizzo": "Via Torino n. 56, Biella",
@@ -844,8 +844,8 @@
    "sito": "http://www.ascontexpromozioni.it/",
    "fonte": "https://www.aefi.it/it/manifestazione/milano-unica-shirt-avenue-2027-62683",
    "sito_fiera": "https://www.milanounica.it/it",
-   "riassunto": null,
-   "fonte_riassunto": null,
+   "riassunto": "Area di Milano Unica specializzata nei tessuti per camiceria, da quelli classici ed eleganti a quelli più casual, per uomo e donna; riservata agli operatori del settore.",
+   "fonte_riassunto": "https://www.milanounica.it/en/milano-unica-exhibition-areas",
    "organizzatore": {
     "nome": "ASCONTEX PROMOZIONI S.R.L.",
     "indirizzo": "Via Alberto Riva Villasanta n. 3, Milano",
@@ -870,8 +870,8 @@
    "sito": "http://www.modain.it/",
    "fonte": "https://www.aefi.it/it/manifestazione/milano-unica-moda-in-tessuti-e-accessori-2027-62684",
    "sito_fiera": "https://www.milanounica.it/it",
-   "riassunto": null,
-   "fonte_riassunto": null,
+   "riassunto": "Salone professionale italiano dedicato a tessuti e accessori per l'abbigliamento, rivolto a buyer e operatori della filiera moda: riunisce aziende tessili con proposte di materiali e tendenze.",
+   "fonte_riassunto": "https://www.milanounica.it",
    "organizzatore": {
     "nome": "S.I.TE.X Spa",
     "indirizzo": "Via Alberto Riva Villasanta 3, Milano",

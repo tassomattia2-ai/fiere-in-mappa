@@ -1127,5 +1127,17 @@
   "hospitality": {
     "testo": "Salone dell'accoglienza dedicato al mondo Ho.Re.Ca.: attrezzature, tecnologie e prodotti per hotel, ristoranti e pubblici esercizi, rivolto agli operatori professionali del settore.",
     "fonte": "https://www.aefi.it/it/manifestazione/hospitality-2027"
+  },
+  "milano unica": {
+    "testo": "Salone professionale italiano dedicato a tessuti e accessori per l'abbigliamento, rivolto a buyer e operatori della filiera moda: riunisce aziende tessili con proposte di materiali e tendenze.",
+    "fonte": "https://www.milanounica.it"
+  },
+  "milano unica - ideabiella": {
+    "testo": "Area di Milano Unica dedicata ai tessuti per l'abbigliamento maschile di alta sartoria, pensata per operatori e buyer del settore moda.",
+    "fonte": "https://www.ideabiella.it/"
+  },
+  "milano unica - shirt avenue": {
+    "testo": "Area di Milano Unica specializzata nei tessuti per camiceria, da quelli classici ed eleganti a quelli più casual, per uomo e donna; riservata agli operatori del settore.",
+    "fonte": "https://www.milanounica.it/en/milano-unica-exhibition-areas"
   }
 }
