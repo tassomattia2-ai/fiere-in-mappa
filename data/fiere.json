@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T11:22:11+00:00",
+ "aggiornato": "2026-12-22T10:55:55+00:00",
  "fonte": "AEFI - Associazione Esposizioni e Fiere Italiane (www.aefi.it)",
  "fiere": [
   {
@@ -806,6 +806,58 @@
     "telefono": "031/6371",
     "email": "info@lariofiere.com",
     "sito": "http://www.lariofiere.com/"
+   }
+  },
+  {
+   "id": "bovimac-2027",
+   "nome": "BOVIMAC",
+   "inizio": "2027-02-05",
+   "fine": "2027-02-07",
+   "settore": null,
+   "tipologia": "Internazionale",
+   "quartiere": "FIERA MILLENARIA DI GONZAGA S.R.L.",
+   "citta": "Gonzaga",
+   "provincia": "MN",
+   "regione": "Lombardia",
+   "lat": 44.954898,
+   "lng": 10.824966,
+   "sito": "http://www.fieramillenaria.it/",
+   "fonte": "https://www.aefi.it/it/manifestazione/bovimac-2027",
+   "sito_fiera": null,
+   "riassunto": null,
+   "fonte_riassunto": null,
+   "organizzatore": {
+    "nome": "Fiera Millenaria di Gonzaga S.r.l.",
+    "indirizzo": "Via fiera millenaria, 13 - 46023, Gonzaga",
+    "telefono": "+39 0376 580.98",
+    "email": "info@fieramillenaria.it",
+    "sito": "http://www.fieramillenaria.it/"
+   }
+  },
+  {
+   "id": "arte-fiera-2027",
+   "nome": "ARTE FIERA",
+   "inizio": "2027-02-05",
+   "fine": "2027-02-07",
+   "settore": null,
+   "tipologia": "Internazionale",
+   "quartiere": "BOLOGNAFIERE S.P.A.",
+   "citta": "Bologna",
+   "provincia": "BO",
+   "regione": "Emilia-Romagna",
+   "lat": 44.509571,
+   "lng": 11.370032,
+   "sito": "http://www.bolognafiere.com/",
+   "fonte": "https://www.aefi.it/it/manifestazione/arte-fiera-2027",
+   "sito_fiera": "https://www.artefiera.it/home/776.html",
+   "riassunto": null,
+   "fonte_riassunto": null,
+   "organizzatore": {
+    "nome": "BolognaFiere S.p.A.",
+    "indirizzo": "Via della Fiera, 20 - 40127 Bologna, Bologna",
+    "telefono": "+39 051 28.21.11",
+    "email": "bolognafiere@pec.bolognafiere.it",
+    "sito": "http://www.bolognafiere.com/"
    }
   }
  ]
