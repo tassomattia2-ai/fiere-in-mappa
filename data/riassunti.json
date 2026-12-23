@@ -1143,5 +1143,13 @@
   "fornitore offresi - salone internazionale della subfornitura meccanica": {
     "testo": "Salone dedicato alla subfornitura meccanica che si tiene a LarioFiere di Erba: mette in contatto aziende di lavorazioni conto terzi e committenti dell'industria, con focus su meccanica strumentale, macchinari e tecnologie.",
     "fonte": "https://www.aefi.it/it/manifestazione/fornitore-offresi-2027"
+  },
+  "arte fiera": {
+    "testo": "Appuntamento bolognese dedicato all'arte moderna e contemporanea, a carattere internazionale, organizzato da BolognaFiere. Ospita anche un'area per antiquariato, filatelia e numismatica.",
+    "fonte": "https://www.aefi.it/it/manifestazione/arte-fiera-2027"
+  },
+  "bovimac": {
+    "testo": "Rassegna agricola di Gonzaga, nel Mantovano, con una mostra di bovini e un'esposizione di macchine per agricoltura e allevamento. Si rivolge soprattutto al mondo della zootecnia e dell'agricoltura.",
+    "fonte": "https://www.aefi.it/it/manifestazione/bovimac-2027"
   }
 }

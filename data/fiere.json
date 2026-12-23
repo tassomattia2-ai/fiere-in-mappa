@@ -824,8 +824,8 @@
    "sito": "http://www.fieramillenaria.it/",
    "fonte": "https://www.aefi.it/it/manifestazione/bovimac-2027",
    "sito_fiera": null,
-   "riassunto": null,
-   "fonte_riassunto": null,
+   "riassunto": "Rassegna agricola di Gonzaga, nel Mantovano, con una mostra di bovini e un'esposizione di macchine per agricoltura e allevamento. Si rivolge soprattutto al mondo della zootecnia e dell'agricoltura.",
+   "fonte_riassunto": "https://www.aefi.it/it/manifestazione/bovimac-2027",
    "organizzatore": {
     "nome": "Fiera Millenaria di Gonzaga S.r.l.",
     "indirizzo": "Via fiera millenaria, 13 - 46023, Gonzaga",
@@ -850,8 +850,8 @@
    "sito": "http://www.bolognafiere.com/",
    "fonte": "https://www.aefi.it/it/manifestazione/arte-fiera-2027",
    "sito_fiera": "https://www.artefiera.it/home/776.html",
-   "riassunto": null,
-   "fonte_riassunto": null,
+   "riassunto": "Appuntamento bolognese dedicato all'arte moderna e contemporanea, a carattere internazionale, organizzato da BolognaFiere. Ospita anche un'area per antiquariato, filatelia e numismatica.",
+   "fonte_riassunto": "https://www.aefi.it/it/manifestazione/arte-fiera-2027",
    "organizzatore": {
     "nome": "BolognaFiere S.p.A.",
     "indirizzo": "Via della Fiera, 20 - 40127 Bologna, Bologna",
