@@ -876,8 +876,8 @@
    "sito": "http://www.mido.it/",
    "fonte": "https://www.aefi.it/it/manifestazione/mido-2027",
    "sito_fiera": "https://www.mido.com/",
-   "riassunto": null,
-   "fonte_riassunto": null,
+   "riassunto": "Mostra internazionale dell'occhialeria che copre l'intera filiera: montature, lenti, macchinari, componenti e tecnologie, con aree dedicate a design, formazione e startup e un ricco programma di eventi.",
+   "fonte_riassunto": "https://www.mido.com/",
    "organizzatore": {
     "nome": "IES International Eyewear Solutions S.r.l.",
     "indirizzo": "Via Alberto Riva Villasanta n. 3, Milano",
@@ -902,8 +902,8 @@
    "sito": "http://www.fieraroma.it/",
    "fonte": "https://www.aefi.it/it/manifestazione/roma-international-estetica-2027",
    "sito_fiera": "https://www.romainternationalestetica.it/",
-   "riassunto": null,
-   "fonte_riassunto": null,
+   "riassunto": "Fiera professionale su estetica e benessere, soprattutto per operatori: cosmetici, attrezzature, nail, hair e barber, con corsi, workshop, competizioni e incontri commerciali.",
+   "fonte_riassunto": "https://www.romainternationalestetica.it/",
    "organizzatore": {
     "nome": "FIERA ROMA S.r.l.",
     "indirizzo": "Via Portuense 1645 - 1647, Roma",
@@ -928,8 +928,8 @@
    "sito": "http://www.mostradoltremare.it/",
    "fonte": "https://www.aefi.it/it/manifestazione/nauticsud-2027",
    "sito_fiera": "https://www.nauticsudofficial.it/",
-   "riassunto": null,
-   "fonte_riassunto": null,
+   "riassunto": "Salone nautico di Napoli, rivolto ad appassionati di mare e operatori: imbarcazioni, anche di lusso, tecnologie e novità del settore nautico, alla Mostra d'Oltremare.",
+   "fonte_riassunto": "https://www.nauticsudofficial.it/",
    "organizzatore": {
     "sito": "http://www.mostradoltremare.it/"
    }
@@ -976,8 +976,8 @@
    "sito": "http://www.fierapordenone.it/",
    "fonte": "https://www.aefi.it/it/manifestazione/extracon-2027",
    "sito_fiera": "https://www.extracon.eu/",
-   "riassunto": null,
-   "fonte_riassunto": null,
+   "riassunto": "Fiera di fumetti, giochi, videogiochi e cultura pop: acquisti di fumetti e gadget, aree gioco, cosplay, spettacoli dal vivo e incontri con disegnatori e ospiti.",
+   "fonte_riassunto": "https://www.extracon.eu/",
    "organizzatore": {
     "nome": "Pordenone Fiere",
     "indirizzo": "Viale Treviso, 1 - 33170, Pordenone",
@@ -1002,8 +1002,8 @@
    "sito": "http://www.piacenzaexpo.it/",
    "fonte": "https://www.aefi.it/it/manifestazione/due-tempi-bei-tempi-moto-expo-piacenza-2027",
    "sito_fiera": null,
-   "riassunto": null,
-   "fonte_riassunto": null,
+   "riassunto": "Mostra di moto a due tempi e youngtimer, rivolta agli appassionati: modelli stradali, da pista, da cross e da enduro, con esposizioni, ospiti ed eventi a Piacenza Expo.",
+   "fonte_riassunto": "https://www.motorbox.com/moto/magazine-moto/due-tempi-bei-tempi-moto-expo-piacenza-orari-biglietti",
    "organizzatore": {
     "nome": "Piacenza Expo S.p.A.",
     "indirizzo": "Via Tirotti n. 11 - Frazione Le Mose, Piacenza",
@@ -1028,8 +1028,8 @@
    "sito": "http://www.pittimmagine.com/",
    "fonte": "https://www.aefi.it/it/manifestazione/taste-2027",
    "sito_fiera": "https://taste.pittimmagine.com/",
-   "riassunto": null,
-   "fonte_riassunto": null,
+   "riassunto": "Fiera del cibo e del vino con produttori italiani di salumi, formaggi, olio, caffè, dolci e distillati. Prima parte della giornata riservata agli operatori, poi aperta al pubblico con biglietto; previsti incontri e masterclass.",
+   "fonte_riassunto": "https://taste.pittimmagine.com/",
    "organizzatore": {
     "nome": "Pitti Immagine S.r.l.",
     "indirizzo": "Via Faenza, 111 - 50123, Firenze",
@@ -1054,8 +1054,8 @@
    "sito": "http://www.fiereparma.it/",
    "fonte": "https://www.aefi.it/it/manifestazione/carpparma-2027",
    "sito_fiera": null,
-   "riassunto": null,
-   "fonte_riassunto": null,
+   "riassunto": "Fiera internazionale dedicata alla pesca alla carpa, con attrezzature e articoli per carpisti e pescatori appassionati, organizzata nel quartiere fieristico di Parma.",
+   "fonte_riassunto": "https://emiliaromagnaturismo.it/en/events/carp-parma",
    "organizzatore": {
     "nome": "Fiere di Parma S.p.A.",
     "indirizzo": "Viale Delle Esposizioni 393A c.a.p 43126, Parma",

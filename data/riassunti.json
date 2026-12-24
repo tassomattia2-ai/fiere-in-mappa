@@ -1151,5 +1151,33 @@
   "bovimac": {
     "testo": "Rassegna agricola di Gonzaga, nel Mantovano, con una mostra di bovini e un'esposizione di macchine per agricoltura e allevamento. Si rivolge soprattutto al mondo della zootecnia e dell'agricoltura.",
     "fonte": "https://www.aefi.it/it/manifestazione/bovimac-2027"
+  },
+  "carpparma": {
+    "testo": "Fiera internazionale dedicata alla pesca alla carpa, con attrezzature e articoli per carpisti e pescatori appassionati, organizzata nel quartiere fieristico di Parma.",
+    "fonte": "https://emiliaromagnaturismo.it/en/events/carp-parma"
+  },
+  "due tempi bei tempi - moto expo piacenza": {
+    "testo": "Mostra di moto a due tempi e youngtimer, rivolta agli appassionati: modelli stradali, da pista, da cross e da enduro, con esposizioni, ospiti ed eventi a Piacenza Expo.",
+    "fonte": "https://www.motorbox.com/moto/magazine-moto/due-tempi-bei-tempi-moto-expo-piacenza-orari-biglietti"
+  },
+  "extracon": {
+    "testo": "Fiera di fumetti, giochi, videogiochi e cultura pop: acquisti di fumetti e gadget, aree gioco, cosplay, spettacoli dal vivo e incontri con disegnatori e ospiti.",
+    "fonte": "https://www.extracon.eu/"
+  },
+  "mido": {
+    "testo": "Mostra internazionale dell'occhialeria che copre l'intera filiera: montature, lenti, macchinari, componenti e tecnologie, con aree dedicate a design, formazione e startup e un ricco programma di eventi.",
+    "fonte": "https://www.mido.com/"
+  },
+  "nauticsud": {
+    "testo": "Salone nautico di Napoli, rivolto ad appassionati di mare e operatori: imbarcazioni, anche di lusso, tecnologie e novità del settore nautico, alla Mostra d'Oltremare.",
+    "fonte": "https://www.nauticsudofficial.it/"
+  },
+  "roma international estetica": {
+    "testo": "Fiera professionale su estetica e benessere, soprattutto per operatori: cosmetici, attrezzature, nail, hair e barber, con corsi, workshop, competizioni e incontri commerciali.",
+    "fonte": "https://www.romainternationalestetica.it/"
+  },
+  "taste": {
+    "testo": "Fiera del cibo e del vino con produttori italiani di salumi, formaggi, olio, caffè, dolci e distillati. Prima parte della giornata riservata agli operatori, poi aperta al pubblico con biglietto; previsti incontri e masterclass.",
+    "fonte": "https://taste.pittimmagine.com/"
   }
 }
