@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T10:44:11+00:00",
+ "aggiornato": "2026-12-27T10:50:03+00:00",
  "fonte": "AEFI - Associazione Esposizioni e Fiere Italiane (www.aefi.it)",
  "fiere": [
   {
@@ -1088,6 +1088,84 @@
     "telefono": "02.4997.1",
     "email": "areatecnica1@fieramilano.it",
     "sito": "http://www.fieramilano.com/"
+   }
+  },
+  {
+   "id": "a-t-automation-testing-2027",
+   "nome": "A & T AUTOMATION & TESTING",
+   "inizio": "2027-02-10",
+   "fine": "2027-02-12",
+   "settore": null,
+   "tipologia": "Nazionale",
+   "quartiere": "LINGOTTO FIERE",
+   "citta": "Torino",
+   "provincia": "TO",
+   "regione": "Piemonte",
+   "lat": 45.036292,
+   "lng": 7.670259,
+   "sito": "www.iegexpo.it",
+   "fonte": "https://www.aefi.it/it/manifestazione/a-t-automation-testing-2027",
+   "sito_fiera": "https://www.aetexpo.it/it",
+   "riassunto": "Fiera della manifattura avanzata per le piccole e medie imprese del Nord: automazione, robotica, intelligenza artificiale, intralogistica, controllo di processo, prove e misure, con un programma di convegni tecnici e workshop.",
+   "fonte_riassunto": "https://www.aetexpo.it/en",
+   "organizzatore": {
+    "nome": "ITALIAN EXHIBITION GROUP SpA",
+    "indirizzo": "Via Emilia 155, Rimini",
+    "telefono": "0541 744111",
+    "email": "info@iegexpo.it",
+    "sito": "www.iegexpo.it"
+   }
+  },
+  {
+   "id": "forum-piscine-2027",
+   "nome": "FORUM PISCINE - OUTEX - FORUMCLUB",
+   "inizio": "2027-02-10",
+   "fine": "2027-02-12",
+   "settore": null,
+   "tipologia": "Internazionale",
+   "quartiere": "BOLOGNAFIERE S.P.A.",
+   "citta": "Bologna",
+   "provincia": "BO",
+   "regione": "Emilia-Romagna",
+   "lat": 44.509571,
+   "lng": 11.370032,
+   "sito": "http://www.ilcampo.it/",
+   "fonte": "https://www.aefi.it/it/manifestazione/forum-piscine-2027",
+   "sito_fiera": "https://www.forumpiscine.it/",
+   "riassunto": null,
+   "fonte_riassunto": null,
+   "organizzatore": {
+    "nome": "Editrice Il Campo S.r.l.",
+    "indirizzo": "Via Amendola 11 c.a.p 40121, Bologna",
+    "telefono": "051255336",
+    "email": "forum@ilcampo.it",
+    "sito": "http://www.ilcampo.it/"
+   }
+  },
+  {
+   "id": "be-fire-2027",
+   "nome": "BE FIRE - International Biomass Heating & Fire Fair",
+   "inizio": "2027-02-10",
+   "fine": "2027-02-12",
+   "settore": null,
+   "tipologia": "Nazionale",
+   "quartiere": "BOLOGNAFIERE S.P.A.",
+   "citta": "Bologna",
+   "provincia": "BO",
+   "regione": "Emilia-Romagna",
+   "lat": 44.509571,
+   "lng": 11.370032,
+   "sito": "http://www.bolognafiere.com/",
+   "fonte": "https://www.aefi.it/it/manifestazione/be-fire-2027",
+   "sito_fiera": null,
+   "riassunto": null,
+   "fonte_riassunto": null,
+   "organizzatore": {
+    "nome": "BolognaFiere S.p.A.",
+    "indirizzo": "Via della Fiera, 20 - 40127 Bologna, Bologna",
+    "telefono": "+39 051 28.21.11",
+    "email": "bolognafiere@pec.bolognafiere.it",
+    "sito": "http://www.bolognafiere.com/"
    }
   }
  ]
