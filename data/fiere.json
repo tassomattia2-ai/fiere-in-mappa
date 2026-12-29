@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28T12:40:46+00:00",
+ "aggiornato": "2026-12-29T11:50:35+00:00",
  "fonte": "AEFI - Associazione Esposizioni e Fiere Italiane (www.aefi.it)",
  "fiere": [
   {
@@ -1166,6 +1166,58 @@
     "telefono": "+39 051 28.21.11",
     "email": "bolognafiere@pec.bolognafiere.it",
     "sito": "http://www.bolognafiere.com/"
+   }
+  },
+  {
+   "id": "pescare-show-2027",
+   "nome": "PESCARE SHOW",
+   "inizio": "2027-02-12",
+   "fine": "2027-02-14",
+   "settore": null,
+   "tipologia": "Internazionale",
+   "quartiere": "ITALIAN EXHIBITION GROUP S.P.A. - RIMINI",
+   "citta": "Rimini",
+   "provincia": "RN",
+   "regione": "Emilia-Romagna",
+   "lat": 44.069734,
+   "lng": 12.526671,
+   "sito": "www.iegexpo.it",
+   "fonte": "https://www.aefi.it/it/manifestazione/pescare-show-2027",
+   "sito_fiera": "https://www.pescareshow.it/it/",
+   "riassunto": null,
+   "fonte_riassunto": null,
+   "organizzatore": {
+    "nome": "ITALIAN EXHIBITION GROUP SpA",
+    "indirizzo": "Via Emilia 155, Rimini",
+    "telefono": "0541 744111",
+    "email": "info@iegexpo.it",
+    "sito": "www.iegexpo.it"
+   }
+  },
+  {
+   "id": "arte-genova-2027",
+   "nome": "ARTE GENOVA",
+   "inizio": "2027-02-12",
+   "fine": "2027-02-14",
+   "settore": null,
+   "tipologia": "Nazionale",
+   "quartiere": "PORTO ANTICO DI GENOVA S.P.A.",
+   "citta": "Genova",
+   "provincia": "GE",
+   "regione": "Liguria",
+   "lat": 44.395713,
+   "lng": 8.942924,
+   "sito": "https://www.nordestfair.com/",
+   "fonte": "https://www.aefi.it/it/manifestazione/arte-genova-2027",
+   "sito_fiera": "https://www.artegenova.com/",
+   "riassunto": null,
+   "fonte_riassunto": null,
+   "organizzatore": {
+    "nome": "Nord Est Fair Srl",
+    "indirizzo": "Via A. Costa,19, 35124 Padova",
+    "telefono": "049.8800305",
+    "email": "carmen@fierenef.com",
+    "sito": "https://www.nordestfair.com/"
    }
   }
  ]
