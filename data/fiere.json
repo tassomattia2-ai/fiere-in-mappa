@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T11:50:35+00:00",
+ "aggiornato": "2026-12-30T11:26:42+00:00",
  "fonte": "AEFI - Associazione Esposizioni e Fiere Italiane (www.aefi.it)",
  "fiere": [
   {
@@ -1218,6 +1218,32 @@
     "telefono": "049.8800305",
     "email": "carmen@fierenef.com",
     "sito": "https://www.nordestfair.com/"
+   }
+  },
+  {
+   "id": "casa-su-misura-2027",
+   "nome": "CASA SU MISURA",
+   "inizio": "2027-02-13",
+   "fine": "2027-02-21",
+   "settore": null,
+   "tipologia": "Nazionale",
+   "quartiere": "PADOVA HALL S.P.A.",
+   "citta": "Padova",
+   "provincia": "PD",
+   "regione": "Veneto",
+   "lat": 45.414087,
+   "lng": 11.887537,
+   "sito": "http://www.fieradipadova.it/",
+   "fonte": "https://www.aefi.it/it/manifestazione/casa-su-misura-2027",
+   "sito_fiera": null,
+   "riassunto": null,
+   "fonte_riassunto": null,
+   "organizzatore": {
+    "nome": "Fiera di Padova",
+    "indirizzo": "Via N. Tommaseo 59 - 35131, Padova",
+    "telefono": "+39 049 840.111",
+    "email": "info@fieradipadova.it",
+    "sito": "http://www.fieradipadova.it/"
    }
   }
  ]
