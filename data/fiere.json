@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T11:45:26+00:00",
+ "aggiornato": "2027-01-01T11:58:35+00:00",
  "fonte": "AEFI - Associazione Esposizioni e Fiere Italiane (www.aefi.it)",
  "fiere": [
   {
@@ -1244,6 +1244,32 @@
     "telefono": "+39 049 840.111",
     "email": "info@fieradipadova.it",
     "sito": "http://www.fieradipadova.it/"
+   }
+  },
+  {
+   "id": "horeca-next-2027",
+   "nome": "HORECA NEXT",
+   "inizio": "2027-02-15",
+   "fine": "2027-02-17",
+   "settore": null,
+   "tipologia": "Nazionale",
+   "quartiere": "PORDENONE FIERE S.P.A.",
+   "citta": "Pordenone",
+   "provincia": "PN",
+   "regione": "Friuli-Venezia Giulia",
+   "lat": 45.941284,
+   "lng": 12.651283,
+   "sito": "http://www.fierapordenone.it/",
+   "fonte": "https://www.aefi.it/it/manifestazione/horeca-next-2027",
+   "sito_fiera": null,
+   "riassunto": null,
+   "fonte_riassunto": null,
+   "organizzatore": {
+    "nome": "Pordenone Fiere",
+    "indirizzo": "Viale Treviso, 1 - 33170, Pordenone",
+    "telefono": "+39 0434 23.21.11",
+    "email": "infofiere@fierapordenone.it",
+    "sito": "http://www.fierapordenone.it/"
    }
   }
  ]
