@@ -1203,5 +1203,9 @@
   "casa su misura": {
     "testo": "Mostra mercato dedicata all'arredamento e ai complementi d'arredo per la casa, ospitata nel quartiere fieristico di Padova e organizzata da Fiera di Padova.",
     "fonte": "https://www.aefi.it/it/manifestazione/casa-su-misura-2027"
+  },
+  "horeca next": {
+    "testo": "Salone biennale di Pordenone dedicato a tecnologie, attrezzature e forniture per il mondo dell'ospitalità: pensato per operatori di alberghi, ristoranti e locali pubblici.",
+    "fonte": "https://www.fierapordenone.it/en/?p=13418"
   }
 }
